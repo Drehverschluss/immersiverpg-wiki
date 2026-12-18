@@ -137,9 +137,9 @@ You raise your World Tier in the quest chapter **Rarity & Progression**: finish 
 ??? question "My crafted armor doesn't count. Why?"
     The World Tier quests only count gear with an **Apotheosis rarity**. You see it in the tooltip: a colored rarity and affix lines. Crafted gear has none.
 
-    Some monsters spawn with such an item and drop it when you help to defeat them, and chests have them too. Later you can give your own gear a rarity at the **Reforging Table**, which is explained in the chapter **Reforging, Salvaging & Sigils**.
+    Some monsters spawn with such an item and drop it when you help to defeat them, and chests have them too. You can also give your own gear a rarity at the [Reforging Table](../progression/apotheosis.md#reforging).
 
-<!-- link: ../progression/world-tier-and-power-level.md (Phase 3), ../progression/rarities.md (Phase 3) -->
+Everything about the five tiers and the Power Level is on the page [World Tier & Power Level](../progression/world-tier-and-power-level.md). What drops where, and how good your chances are, is on the page [Rarities, Uniques & Mythicals](../progression/rarities.md).
 
 ## How to get stronger
 
@@ -190,7 +190,7 @@ Dying costs you something, but it does not throw you back to zero.
 | You keep | Goes into your grave | You lose |
 |---|---|---|
 | Hotbar and offhand | The rest of your inventory | Half of your XP |
-| Armor you wear | | About 10 % of the durability of the gear you keep |
+| Armor you wear | | 10 % of the full durability of the gear you keep |
 | All accessories, also your worn backpack and flasks | | |
 
 Go back to your grave to get your things. There is no key and no teleport to it, and other players can open it too. Your last death is marked on the map.

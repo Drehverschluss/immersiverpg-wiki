@@ -9,7 +9,7 @@ You will die in this pack, probably quite early. This page shows you what you ke
 | You keep | Goes into your grave | You lose |
 |---|---|---|
 | Your hotbar, all 9 slots | The 27 slots of your inventory above the hotbar | 50 % of your XP |
-| Your offhand | | About 10 % of the durability of the gear you keep |
+| Your offhand | | 10 % of the full durability of the gear in your hotbar, offhand and armor slots. Accessories lose nothing |
 | The armor you wear | | The effects of potions and food |
 | **All accessories:** worn backpack, spell book, rings, necklace, relic, belt with its Tool Belt, flasks, lantern and everything else on the character screen | | |
 
@@ -21,16 +21,16 @@ Your [flasks](mana-and-flasks.md#flasks) are full when you come back, and so is 
 
 You lose half of your XP **points**, not half of your levels. High levels need far more points than low ones, so you lose fewer levels than you might think:
 
-| Level before | Level after |
-|---:|---:|
-| 10 | 6 |
-| 15 | 9 |
-| 20 | 13 |
-| 30 | 22 |
-| 40 | 30 |
-| 50 | 38 |
-| 60 | 46 |
-| 100 | 75 |
+| Level before | Level after | With [Memento Mori III](#knowledge-of-death) |
+|---:|---:|---:|
+| 10 | 6 | 9 |
+| 15 | 9 | 14 |
+| 20 | 13 | 19 |
+| 30 | 22 | 28 |
+| 40 | 30 | 38 |
+| 50 | 38 | 48 |
+| 60 | 46 | 57 |
+| 100 | 75 | 95 |
 
 If you die again and again, it adds up: 30, then 22, then 15, then 10. The lost half is really gone, it is not in your grave. Your points in the skill tree and their XP are safe.
 
@@ -39,18 +39,17 @@ If you die again and again, it adds up: 30, then 22, then 15, then 10. The lost 
 
 ### The durability of your gear
 
-Every item you keep loses about **10 % of the durability it has left**. A little bit of luck comes on top: up to 5 % of its full durability, up or down.
+Every item in your hotbar, your offhand and your armor slots loses **10 % of its full durability**, rounded up. It is always the same amount, no matter how worn the item is, and luck plays no part.
 
 | Item | Before | After |
-|---|---:|---|
-| New Netherite Sword | 2,031 of 2,031 | about 1,726 to 1,930 |
-| Half used Netherite Sword | 1,015 of 2,031 | about 812 to 1,015 |
-| New Diamond Chestplate | 528 of 528 | about 449 to 502 |
+|---|---:|---:|
+| New Netherite Sword | 2,031 of 2,031 | 1,827 |
+| Half used Netherite Sword | 1,015 of 2,031 | 811 |
+| New Diamond Chestplate | 528 of 528 | 475 |
 
-??? note "Gear that is almost broken"
-    When an item has very little durability left, luck counts for more than the loss. It can even come back with a bit **more** than before, or it can break. Breaking is not the end, see [Broken gear](#broken-gear).
-
-Things without durability, like food or blocks in your hotbar, stay as they are.
+- A new item survives **nine deaths**, the tenth one breaks it. So repair your gear from time to time.
+- If an item has less than that left, it is **Broken** afterwards, but never destroyed. You can repair it, see [Broken gear](#broken-gear).
+- Your accessories lose nothing, and neither do things without durability, like food or blocks.
 
 ## Your grave
 
@@ -82,7 +81,7 @@ It ends early when you
 When you open your grave, 5 seconds are left. So look where you want to run first.
 
 !!! warning "Is your grave too far away?"
-    Two minutes are not enough for a long trip. Sleep in a bed or activate a Waystone close to the place before you enter a dungeon, then the way back is short. And take a second set of food and torches from home.
+    Two minutes are not enough for a long trip. So sleep in a bed close to the place before you enter a dungeon, then you respawn there. A Waystone does not set your respawn point, but if you have activated one close by, you can teleport to it from another Waystone. That costs XP. And take a second set of food and torches from home.
 
 ## Dying with friends
 
@@ -156,7 +155,7 @@ The graves come from **Corail Tombstone**, and the mod has much more to offer. O
 Each level gives you **one point** for a perk. The first level needs 2 knowledge, the second 5, the third 10, the fifth 26 and the tenth 101.
 
 !!! tip "Start with Memento Mori"
-    It costs three points, and then you keep **all of your XP** when you die.
+    It costs three points, and then you keep **90 % of your XP** when you die instead of half of it.
 
 ### All perks
 
@@ -164,8 +163,8 @@ The perks are in four branches. The second row of a branch opens after 5 levels 
 
 | Branch | Row | Perk | Levels | Effect per level |
 |---|---:|---|---:|---|
-| Thanatomancy | 1 | **Memento Mori** | 3 | You keep 70 %, then 90 %, then 100 % of your XP when you die |
-| Thanatomancy | 1 | **Jailer** | 5 | Only for Grave Keys, and they do not exist in this pack. Save your points |
+| Thanatomancy | 1 | **Memento Mori** | 3 | You keep 70 %, then 80 %, then 90 % of your XP when you die, never all of it |
+| Thanatomancy | 1 | **Jailer** | 5 | Turned off in this pack |
 | Thanatomancy | 2 | **Necromancer** | 5 | +20 % chance that undead you control cast spells, needs a bad Alignment |
 | Athanocracy | 1 | **Guardian** | 5 | 5 % less damage taken |
 | Athanocracy | 1 | **Witch Doctor** | 5 | 10 % chance to keep a Voodoo Poppet when it saves you |
@@ -183,7 +182,9 @@ The perks are in four branches. The second row of a branch opens after 5 levels 
 | Animathurgy | 2 | **Scribe** | 5 | The Book of Disenchantment saves one more enchantment |
 | Animathurgy | 3 | **Priest** | 5 | 5 % chance to pray again right away, needs Channeler |
 
-Nearly every level costs one point, only the last levels of Jailer and Necromancer cost more. Around Halloween, Christmas and in March, some perks get free extra levels. They are shown in purple.
+The levels of Memento Mori in the perk window still show the numbers of the mod, up to 100 %. In this pack, it is 70 / 80 / 90 %.
+
+Nearly every level costs one point, only the last levels of Necromancer cost more. Around Halloween, Christmas and in March, some perks get free extra levels. They are shown in purple.
 
 You want to choose again? The **Book of Oblivion** resets your perks, once every 2 hours at most.
 
@@ -248,6 +249,8 @@ Put 4 Grave Dust into the corners, Clay Balls at the top and the bottom, Leather
     | **Lightning Resistance** | Lightning Rod | 75 % less damage from lightning |
     | **Frost Resistance** | Snowball | 75 % less damage from frost |
     | **Mercy** | Honeycomb | Shares your good effects with your friends nearby |
+
+    There is one more that you can not craft: the **Scroll of Projectile Reflection** sends arrows and other projectiles back to the shooter. You can only get it from a **Grave Guardian**, who rarely appears next to a decorative grave, about as often as a soul. The guardian trades random scrolls for a Wither Skeleton Skull or for Ghast Tears, and this one can be among them.
 
 ??? note "All books"
     Hold the book in your offhand and the item in your main hand, then right-click a haunted grave. The book is used up.

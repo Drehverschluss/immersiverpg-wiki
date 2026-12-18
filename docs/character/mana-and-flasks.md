@@ -65,7 +65,7 @@ Spells you hold, like Arcane Beam, Blizzard or Whirlwind, pay bit by bit while t
 
 ### Make spells cheaper
 
-Some gear lowers the **Mana Cost**. All of it adds up, but a spell never costs less than **half** of its price. With the enchantment **Spell Infinity** on your weapon, the limit is 30 %.
+Some gear lowers the **Mana Cost**. All of it adds up, but a spell never costs less than **half** of its price. The enchantment **Spell Infinity** on your weapon helps twice: it counts as another -20 % Mana Cost, and it moves the limit from 50 % down to 30 %.
 
 **Overcharge** does the opposite: your spells cost more and get stronger for it. With 20 % Overcharge, a spell costs 20 % more mana and deals 10 % more damage or healing.
 
@@ -84,9 +84,7 @@ The armor of casters is the most reliable source. These are the values of a **fu
 
 - **Casters** are all Wizards, Stormcaller, Blightcaller and Priest. The steps are the ones from the [armor tables](classes-and-skills.md#the-classes-in-detail) of the classes.
 - **Warrior, Rogue, Berserker and all archers get no mana from their armor.** They use enchantments, jewelry, Mana Leech and potions instead.
-- A higher **Power Level** raises the mana and the regeneration of a piece by 10 % per level.
-
-<!-- link: ../progression/world-tier-and-power-level.md (Phase 3) -->
+- A higher [Power Level](../progression/world-tier-and-power-level.md#power-level) raises the mana and the regeneration of a piece by 10 % per level.
 
 ### Mana Leech
 
@@ -150,9 +148,9 @@ And there are two sets of a ring and a necklace. The bonus needs both pieces:
 
 More about them is in the wiki of the mod: [jewelry and sets](https://github.com/Drehverschluss/RunelessRPG/wiki/Jewelry-and-Sets) and [relics](https://github.com/Drehverschluss/RunelessRPG/wiki/Relics).
 
-Affixes and gems on your gear can give mana too.
+Where you find all these pieces is on the page [Rarities, Uniques & Mythicals](../progression/rarities.md#jewelry-for-your-mana).
 
-<!-- link: ../progression/apotheosis.md (Phase 3), ../progression/rarities.md (Phase 3) -->
+[Affixes](../progression/apotheosis.md#affixes-for-casters) and [gems](../progression/apotheosis.md#the-gems-of-this-pack) on your gear can give mana too. Look for the **Gem of the Wellspring** and the **Gem of Flux**.
 
 ## Mana potions
 
@@ -167,7 +165,7 @@ You brew them at a normal **Brewing Stand**. Start with a Potion of Mana, it is 
 | **Borrowed Power** | For 30 seconds, you can keep casting below zero, down to minus half of your maximum | Potion of Mana + Fermented Spider Eye |
 | **Mana Harvest** | Defeated monsters drop mana orbs for 3 minutes, with a chance of 50 % | Potion of Mana + Rabbit's Foot |
 | **Mana Harvest**, long | The same for 8 minutes | Mana Harvest + Redstone |
-| **Mana Harvest II** | Every defeated monster drops one, for 90 seconds | Mana Harvest + Glowstone Dust |
+| **Mana Harvest II** | The same with a chance of 100 %, for 90 seconds | Mana Harvest + Glowstone Dust |
 
 Splash and lingering potions work too, so you can help your friends. You also find mana potions in chests, and the **Wizard Merchant** sells them: Mana for 2 emeralds, Magical Stability for 3 and Mana II for 4.
 
@@ -182,6 +180,8 @@ Splash and lingering potions work too, so you can help your friends. You also fi
 ![Mana orbs of different sizes, the biggest one sparkles](../assets/images/character/mana-orbs.jpg){ width="1000" height="340" loading=lazy }
 
 These small blue orbs only drop while you have **Mana Harvest**. Walk over one to get **3 % of your mana**. Orbs that lie close together merge, up to five of them. They stay on the ground for 30 seconds, and your friends can pick them up too.
+
+If you defeat several monsters in the same moment, for example with an area spell, only the first one has the full chance. Every other one has a quarter of it. This also goes for Mana Harvest II.
 
 Bosses drop none when they die. Instead, your hits on a boss have a chance of 10 % to create one near you, or 20 % with Mana Harvest II.
 
@@ -283,7 +283,7 @@ You can not craft tier 2 to 4, and you can not upgrade a flask to the next tier.
 | Apotheosis elite | 10 % | 4 % |
 | Renegade | 10 % | 3 % |
 
-Here the tier depends on the level of the enemy and on your [World Tier](../start/getting-started.md#world-tier), the better one counts. The value of a template follows the same tiers as with bosses.
+Here the tier depends on the level of the enemy and on your [World Tier](../progression/world-tier-and-power-level.md#world-tier), the better one counts. The value of a template follows the same tiers as with bosses.
 
 | Tier | Level of the enemy | Or your World Tier |
 |---|---|---|
@@ -321,7 +321,7 @@ Some examples:
 | **Generous** | Prefix | 10 to 20 % more healing or mana |
 | **Thrifty** | Prefix | 10 to 25 % fewer charges per sip |
 | **Welling** | Prefix | The flask refills on its own, 10 to 20 charges per minute |
-| **Desperate** | Prefix | Below 35 % life, the whole sip works at once. The rarest one |
+| **Desperate** | Prefix | Only for Life Flasks, not for vials. Below 35 % life, the whole sip works at once, but it gives 15 % less. The rarest one |
 | **of the Wind** | Suffix | 10 to 20 % more speed |
 | **of Stone Skin** | Suffix | 6 to 12 % less damage taken |
 | **of Clean Blood** | Suffix | Removes poison and keeps it away |

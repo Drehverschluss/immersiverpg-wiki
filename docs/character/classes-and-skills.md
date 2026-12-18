@@ -82,9 +82,7 @@ Spells have tiers from 2 to 5, and **each book holds one spell per tier**. For m
 You can own the books of several classes and switch between them. Just wait until the spells of the old book are ready again: while one of them is on cooldown, you can not take the book off. After every cast, the book is locked for at least 10 seconds.
 
 !!! info "You find gear for every class"
-    The pack does not look at your class when it rolls loot. You will find robes as a Warrior and axes as a Wizard. Keep what you like, trade it with your friends or take it apart.
-
-<!-- link: ../progression/crafting-and-upgrades.md (Phase 3) -->
+    The pack does not look at your class when it rolls loot. You will find robes as a Warrior and axes as a Wizard, see [What drops where](../progression/rarities.md#what-drops-where). Keep what you like, trade it with your friends or [take it apart](../progression/crafting-and-upgrades.md#take-gear-apart-for-materials).
 
 ## Use your spells
 
@@ -135,9 +133,9 @@ Wands, staves, grimoires and instruments cast a spell instead, you find it in th
 Pick your class from the tabs. For every class you find its weapons, the spells of its book, its armor and the passives of its skill tree.
 
 !!! note "How to read the armor tables"
-    The values are for the **full set** of four pieces, without enchantments, affixes and Power Level. Step 1 and 2 are crafted, step 3 is the netherite upgrade. For step 4 you use a piece of step 2 or 3 with a special template and a rare crystal at the Smithing Table. Both are rare loot. The second piece and the fourth piece of a step 4 set give an extra bonus.
+    The values are for the **full set** of four pieces, without enchantments, affixes and [Power Level](../progression/world-tier-and-power-level.md#power-level). Step 1 and 2 are crafted, step 3 is the netherite upgrade. For step 4 you use a piece of step 2 or 3 with a special template and a rare crystal at the Smithing Table. Both are rare loot, see [From the first robe to a full set](../progression/crafting-and-upgrades.md#from-the-first-robe-to-a-full-set). The second piece and the fourth piece of a step 4 set give an extra bonus.
 
-<!-- link: ../progression/crafting-and-upgrades.md (Phase 3), ../world/bosses.md (Phase 4) -->
+<!-- link: ../world/bosses.md (Phase 4) -->
 
 <!-- class details: start -->
 
@@ -1236,7 +1234,7 @@ Several mods add to all classes. You do not have to know which is which, but it 
 
 | Mod | What it adds |
 |---|---|
-| **Arsenal** | Named unique weapons and shields that you can only find |
+| **Arsenal** | Named [unique weapons and shields](../progression/rarities.md#all-unique-weapons) that you can only find |
 | **Armory** | The two step 4 sets for each class of the RPG Series |
 | **Loot & Explore** and its addons | Netherite weapons improved with the trophies of the Ender Dragon, the Wither, the Elder Guardian and the Frost Monarch, and the spells of tier 5 |
 | **Jewelry** and **Additional Jewelry** | Rings, necklaces and gemstones |
@@ -1247,9 +1245,7 @@ You can wear **two rings, one necklace and one relic** next to your spell book.
 
 ![The character screen of a wizard with rings, necklace, spell book, relic and flasks](../assets/images/character/character-screen-caster.jpg){ width="960" height="542" loading=lazy }
 
-**Jewelry** is the cheapest way to get stronger early. A ring made of copper, iron or gold needs only the metal. Gemstones give you rings and necklaces for your attribute, and later you upgrade them with netherite. The best pieces are unique and only drop as loot. The quest chapter **Jewelry** shows all of them, and the **Jeweler** in some villages buys and sells them.
-
-<!-- link: ../progression/rarities.md (Phase 3), ../progression/apotheosis.md (Phase 3) -->
+**Jewelry** is the cheapest way to get stronger early. A ring made of copper, iron or gold needs only the metal. Gemstones give you rings and necklaces for your attribute, and later you upgrade them with netherite. The best pieces are [unique](../progression/rarities.md#uniques) and only drop as loot. The quest chapter **Jewelry** shows all of them, and the **Jeweler** in some villages buys and sells them. How you add affixes and gems to your jewelry is on the page [Apotheosis in the Pack](../progression/apotheosis.md#affixes-on-jewelry).
 
 ### Traders for your class
 

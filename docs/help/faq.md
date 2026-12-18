@@ -76,7 +76,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
     If you want to fight against each other, see [Spells in PvP](#for-server-owners).
 
 ??? question "Spell Resistance doesn't seem to do anything"
-    It works: 10 points block 33 % of spell damage, 20 points 50 % and 60 points 75 %. One way to get it is the **Gem of the Wardstone** in your boots.
+    It works: 10 points block 33 % of spell damage, 20 points 50 % and 60 points 75 %. One way to get it is the [Gem of the Wardstone](../progression/apotheosis.md#spell-resistance) in your boots.
 
     If you test it with `/damage`, the chat message always shows the number you typed in. Check your health instead.
 
@@ -92,7 +92,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
 ## Death and travel
 
 ??? question "What do I lose when I die?"
-    Half of your XP and about 10 % of the durability of the gear you keep. You keep your hotbar, offhand, armor and all accessories. The rest of your inventory goes into a grave. See [When you die](../start/getting-started.md#when-you-die).
+    Half of your XP and 10 % of the full durability of the gear you keep. You keep your hotbar, offhand, armor and all accessories. The rest of your inventory goes into a grave. See [When you die](../start/getting-started.md#when-you-die).
 
 ??? question "Why can everyone open my grave?"
     Graves are open right away, and there is no Grave Key. Death should cost you something, so you have to make your own way back. On the other hand, your friends can get your things for you.
