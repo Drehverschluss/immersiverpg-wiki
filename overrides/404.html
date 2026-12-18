@@ -1,0 +1,18 @@
+{#- Shown by GitHub Pages for every unknown address. The url filter makes all links start at /immersiverpg-wiki/ -#}
+{% extends "main.html" %}
+
+{% block htmltitle %}
+  <title>Page not found - {{ config.site_name }}</title>
+{% endblock %}
+
+{% block content %}
+  <h1>Page not found</h1>
+  <p>This page does not exist (anymore). Maybe I moved it, or there is a typo in the address.</p>
+  <p>Try the <strong>search</strong> at the top of the page, or continue here:</p>
+  <ul>
+    <li><a href="{{ 'start/' | url }}">Start</a>: install the pack and take your first steps</li>
+    <li><a href="{{ 'help/faq/' | url }}">FAQ</a>: answers to the questions I get most often</li>
+    <li><a href="https://discord.gg/Gv7RK8czWy">Discord</a>: ask me, or tell me about the broken link</li>
+  </ul>
+  <p><a class="md-button md-button--primary" href="{{ '.' | url }}">Back to the home page</a></p>
+{% endblock %}

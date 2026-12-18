@@ -92,6 +92,7 @@ def page(info, sections):
     count = {p: sum(len(g[1]) for s in sections if s[0] == p for g in s[2]) for p in "ABC"}
     version = re.search(r"\((v[^)]+)\)", info["Stand"])[1]
     out = [
+        "---", 'description: "All mods, resource packs and shaders of the pack with their versions, sorted by topic, with client-only mods and my own mods marked."', "---", "",
         "# Mod List", "",
         f"All mods of the pack in version **{version}**, sorted by topic. These are {count['A']} mods for client and server, "
         f"{count['B']} mods that only the client needs, and {count['C']} resource packs and shaders.", "",

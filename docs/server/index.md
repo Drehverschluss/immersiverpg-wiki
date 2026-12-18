@@ -1,3 +1,7 @@
+---
+description: "Set up your own server: download, first start, memory, Distant Horizons and Chunky, updates, parties, claimed chunks and Waystones."
+---
+
 # Server Setup
 
 You want to play with friends on your own server? This page takes you from the download to the first join. After that, it shows you how to prepare the world, how to update and which settings are worth a look.
@@ -287,8 +291,8 @@ You find the answers to these questions in the FAQ, under [For server owners](..
 |---|---|
 | **"Minecraft 1.21 requires Java 21"** | The script found an older Java or none. Install Java 21, or set `IRPG_MC_JAVA` to its path. |
 | **The server does not go on after `EULA:`** | It waits for your answer, see [First start](#first-start). Or write `eula=true` into `eula.txt`. |
-| **Players can not join because of mods** | Server and player have different versions of the pack |
-| **Players outside of your home can not connect** | Open the port 25565 in your router, or use the port you set in `server.properties` |
+| **Players cannot join because of mods** | Server and player have different versions of the pack |
+| **Players outside of your home cannot connect** | Open the port 25565 in your router, or use the port you set in `server.properties` |
 | **The skill trees look wrong** | [Fix the order](#skill-trees-in-an-older-world) of the data packs |
 | **The server does not react after `Done`** | Give it a minute, it is still calculating the loot lists. This happens after every start. |
 | **The far view is empty** | It only shows land that exists. [Generate an area](#generate-the-world-in-advance) or explore. |

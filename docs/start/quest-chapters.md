@@ -1,3 +1,7 @@
+---
+description: "All 48 chapters of the quest book with their number of quests, what they are about, how they unlock and a recommended order."
+---
+
 # Quest Chapters
 
 The quest book is the best guide to this pack. It has **48 chapters** with **1,826 quests** in 8 groups, and this page lists all of them in the order of the book.

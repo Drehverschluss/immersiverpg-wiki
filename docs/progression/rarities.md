@@ -1,3 +1,7 @@
+---
+description: "What stars and colors mean, what drops where and how good your chances are, with all 103 Uniques, the Mythicals and all 29 sets."
+---
+
 # Rarities, Uniques & Mythicals
 
 Loot in this pack goes from a simple iron sword to a Unique that you may find once in a world. This page shows you how to read the rarity of an item, what drops where and how good your chances are.
@@ -17,7 +21,7 @@ The line with the stars shows the rarity of an item. What it means depends on on
 
 So a Netherite Claymore without affixes is always Legendary. If you find one with Rare affixes, it says Rare. It is still the same strong claymore, so do not throw it away because of three stars.
 
-**Uniques and Mythicals are the exception.** They always stay Unique or Mythical, with or without affixes. To see how good the affixes of such an item are, look at the color of its name.
+**Uniques and Mythicals are the exception.** They always stay Unique or Mythical, with or without affixes. To see how good the affixes of such an item are, look at the color of its name. A few other items with six stars do not keep them when they get affixes, for example the Soul Elytra and the Prismarine Chestplate.
 
 ![An Aeternium Claymore with Rare affixes: blue name, but still six stars](../assets/images/progression/mythical-affixes.png){ width="540" height="420" loading=lazy }
 
@@ -71,10 +75,10 @@ The gear of the classes comes in four tiers. When something drops "RPG gear", it
 | **3** | Netherite | Class armor of step 3 | Gemstones with netherite | Greater relics |
 | **4** | Ruby, Aeternium and crystal | - | - | Superior relics |
 
-Armor ends at tier 3. The next step are the [set pieces](#set-pieces), and for jewelry it is [Uniques](#uniques).
+Armor ends at tier 3. The next step is a [set piece](#set-pieces), and for jewelry it is [Uniques](#uniques).
 
 !!! info "You find gear for every class"
-    The pack does not look at your class when it rolls loot. Keep what you like, trade the rest with your friends or [take it apart](crafting-and-upgrades.md#take-gear-apart-for-materials).
+    The pack does not look at your class when it rolls loot. Keep what you like, trade the rest with your friends or [take it apart](crafting-and-upgrades.md#salvage-gear-for-materials).
 
 ## What drops where
 
@@ -197,7 +201,7 @@ Uniques have a name, a red rarity and something no other item has. There are **1
 - **They have no tiers.** All unique claymores are equally strong, for example. They only differ in their effect.
 - **They get stronger with the Power Level.** A Unique from a tier 6 boss has Power Level 7 or 8. You can raise it further with [Nebula Ascension Gems](crafting-and-upgrades.md#raise-the-power-level), normal Ascension Gems do not work on Uniques.
 - **They can have [affixes, sockets and gems](apotheosis.md)** like every other item. Unique jewelry follows the same rules as normal jewelry.
-- **You can not craft them.**
+- **You cannot craft them.**
 
 ### Where Uniques come from
 

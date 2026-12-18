@@ -1,3 +1,7 @@
+---
+description: "All 44 bosses and minibosses in six tiers: where to find them, how to call them, what they drop, and how Boss Hunt works."
+---
+
 # Bosses
 
 There are 44 bosses and minibosses in this pack, and I sorted all of them into six tiers. This page shows you what each tier expects from you, where you find every single boss, and what you get for beating it.
@@ -259,7 +263,7 @@ On top of the items of its own mod, each boss rolls for this loot. All rolls are
 - **The Power Level** can be higher when your World Tier is high.
 - **All details** are in [What bosses drop](../progression/rarities.md#bosses) on the Rarities page. There you also find the [RPG tiers](../progression/rarities.md#the-four-rpg-tiers).
 - **Flasks and templates** have their own table in [Better flasks](../character/mana-and-flasks.md#better-flasks).
-- **Four bosses drop a trophy** for weapons that you can not get anywhere else: the Elder Guardian, the Wither, the Ender Dragon and the Frost Monarch. See [Boss weapons](../progression/rarities.md#boss-weapons).
+- **Four bosses drop a trophy** for weapons that you cannot get anywhere else: the Elder Guardian, the Wither, the Ender Dragon and the Frost Monarch. See [Boss weapons](../progression/rarities.md#boss-weapons).
 
 ### Treasure
 
@@ -380,7 +384,7 @@ The tiers, the drop chances and the pack info come from my mod **Boss Checklist 
 These enemies have no tier and do not count for Boss Hunt:
 
 - **Brutal Bosses** guard treasure chests in structures. Their level depends on the place, see [below](#brutal-bosses).
-- **Apothic Invaders** and elites come from Apotheosis and appear anywhere, starting with the World Tier Frontier. See [Special enemies](../progression/apotheosis.md#special-enemies).
+- **Apotheosis Invaders** and elites have a name above their head and appear anywhere, starting with the World Tier Frontier. See [Special enemies](../progression/apotheosis.md#special-enemies).
 - **The Ocean Dragon** of Seadwellers is not an enemy at all. It gives you quests, so please do not fight it.
 - **Renegades** are adventurers like you, only not friendly. See [Renegades](dungeons-and-difficulty.md#renegades).
 - **The soldiers of the Frost Monarch** can attack you in the snow. See [The Eternal Frostsiege](dungeons-and-difficulty.md#the-eternal-frostsiege).

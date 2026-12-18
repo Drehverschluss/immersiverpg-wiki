@@ -74,6 +74,8 @@ nav = [
 
 [project.theme]
 language = "en"
+# Own templates: 404 page and the browser title of the home page
+custom_dir = "overrides"
 logo = "assets/images/logo.png"
 favicon = "assets/images/favicon.png"
 # No Google Fonts, the local fonts are loaded in extra.css

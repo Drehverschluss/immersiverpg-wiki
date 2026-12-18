@@ -1,3 +1,7 @@
+---
+description: "All mods, resource packs and shaders of the pack with their versions, sorted by topic, with client-only mods and my own mods marked."
+---
+
 # Mod List
 
 All mods of the pack in version **v0.10.0-Beta**, sorted by topic. These are 350 mods for client and server, 74 mods that only the client needs, and 27 resource packs and shaders.

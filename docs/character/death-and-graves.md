@@ -1,3 +1,7 @@
+---
+description: "What you keep and lose when you die: XP, durability and your grave, how to get your things back, and how to cheat death."
+---
+
 # Death & Graves
 
 You will die in this pack, probably quite early. This page shows you what you keep, what goes into your grave, what you lose, and how you can get better at cheating death.
@@ -13,7 +17,7 @@ You will die in this pack, probably quite early. This page shows you what you ke
 | The armor you wear | | The effects of potions and food |
 | **All accessories:** worn backpack, spell book, rings, necklace, relic, belt with its Tool Belt, flasks, lantern and everything else on the character screen | | |
 
-So put the things you can not afford to lose into your hotbar, or into the backpack you **wear**. A backpack that lies in your inventory goes into the grave like everything else.
+So put the things you cannot afford to lose into your hotbar, or into the backpack you **wear**. A backpack that lies in your inventory goes into the grave like everything else.
 
 Your [flasks](mana-and-flasks.md#flasks) are full when you come back, and so is your mana.
 
@@ -35,7 +39,7 @@ You lose half of your XP **points**, not half of your levels. High levels need f
 If you die again and again, it adds up: 30, then 22, then 15, then 10. The lost half is really gone, it is not in your grave. Your points in the skill tree and their XP are safe.
 
 !!! tip "Spend your levels"
-    Before a dangerous trip, use your levels for enchanting or for binding a spell. What you have spent, you can not lose.
+    Before a dangerous trip, use your levels for enchanting or for binding a spell. What you have spent, you cannot lose.
 
 ### The durability of your gear
 
@@ -250,7 +254,7 @@ Put 4 Grave Dust into the corners, Clay Balls at the top and the bottom, Leather
     | **Frost Resistance** | Snowball | 75 % less damage from frost |
     | **Mercy** | Honeycomb | Shares your good effects with your friends nearby |
 
-    There is one more that you can not craft: the **Scroll of Projectile Reflection** sends arrows and other projectiles back to the shooter. You can only get it from a **Grave Guardian**, who rarely appears next to a decorative grave, about as often as a soul. The guardian trades random scrolls for a Wither Skeleton Skull or for Ghast Tears, and this one can be among them.
+    There is one more that you cannot craft: the **Scroll of Projectile Reflection** sends arrows and other projectiles back to the shooter. You can only get it from a **Grave Guardian**, who rarely appears next to a decorative grave, about as often as a soul. The guardian trades random scrolls for a Wither Skeleton Skull or for Ghast Tears, and this one can be among them.
 
 ??? note "All books"
     Hold the book in your offhand and the item in your main hand, then right-click a haunted grave. The book is used up.

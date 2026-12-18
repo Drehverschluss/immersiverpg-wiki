@@ -1,3 +1,7 @@
+---
+description: "How you and your gear get stronger: World Tier, Power Level, rarities, Uniques, upgrades, affixes and gems."
+---
+
 # Loot & Progression
 
 These pages explain how you and your gear get stronger: where the good loot is, how to read it, and how to improve what you already have.
@@ -23,7 +27,7 @@ These pages explain how you and your gear get stronger: where the good loot is, 
 | How to get a set | [From the first robe to a full set](crafting-and-upgrades.md#from-the-first-robe-to-a-full-set) |
 | Which crystal your class needs | [Which crystal do you need?](crafting-and-upgrades.md#which-crystal-do-you-need) |
 | How to raise the Power Level of an item | [Raise the Power Level](crafting-and-upgrades.md#raise-the-power-level) |
-| What to do with old gear | [Take gear apart](crafting-and-upgrades.md#take-gear-apart-for-materials) |
+| What to do with old gear | [Salvage gear for materials](crafting-and-upgrades.md#salvage-gear-for-materials) |
 | Why no more enchantments fit | [How many enchantments fit](crafting-and-upgrades.md#how-many-enchantments-fit) |
 | How to get better affixes | [Reforging](apotheosis.md#reforging) |
 | Which gem is good for you | [The gems of this pack](apotheosis.md#the-gems-of-this-pack) |

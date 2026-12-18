@@ -1,3 +1,7 @@
+---
+description: "How to install the pack, how much RAM it needs, which Java arguments I recommend, what to expect on the first start and how to update."
+---
+
 # Installation & Requirements
 
 This page shows you what the pack needs, how to install it and what to expect on the first start.

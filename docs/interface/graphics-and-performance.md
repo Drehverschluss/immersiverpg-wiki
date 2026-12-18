@@ -1,3 +1,7 @@
+---
+description: "How to get more FPS, shader profiles, Distant Horizons, video settings, all resource packs in their order and the performance mods."
+---
+
 # Graphics & Performance
 
 The pack comes with a shader, a far view, new textures and animations, and everything is already set up. This page shows you what does what, and what you can turn down if you want more FPS.
@@ -173,7 +177,7 @@ Hover over a mark to see the names, and click it to see every single file. All m
     | Fresh Animations | New movements for the animals and monsters of Minecraft |
     | Better Lanterns | Lanterns and chains in 3D |
     | Modded Omelet | Spawn eggs that look like their creature |
-    | Traveler's Titles Conflict Fix | Makes the next two packs work together |
+    | **Traveler's Titles Conflict Fix** | My pack. Makes the next two packs work together. |
     | Biome Edition Traveler's Titles | Painted titles for biomes |
     | Visual Titles | Painted titles for dimensions |
     | Eating Animations x Quark | Eating animations for the food of Quark |

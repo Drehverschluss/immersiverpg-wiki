@@ -200,3 +200,31 @@
 .md-visually-hidden .headerlink {
   display: none;
 }
+
+/* Home page: small version line and a strip of four pictures, two per row on a phone */
+.md-typeset .wiki-version {
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+.md-typeset .wiki-strip {
+  grid-template-columns: repeat(auto-fit, minmax(min(45%, 11rem), 1fr));
+}
+
+.md-typeset .wiki-strip p {
+  margin: 0;
+}
+
+.md-typeset .wiki-strip img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.2rem;
+}
+
+/* Commands and settings in tables stay in one line, narrow screens scroll the table */
+.md-typeset :is(td, th) code {
+  white-space: nowrap;
+}

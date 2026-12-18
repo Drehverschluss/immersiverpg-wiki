@@ -1,3 +1,7 @@
+---
+description: "Help for the pack: FAQ, known issues, changelogs, credits, the mod list and how to report a bug."
+---
+
 # Help
 
 Something is unclear or does not work? You find answers, known problems and the history of the pack here. If you do not find what you are looking for, ask me on [Discord](https://discord.gg/Gv7RK8czWy).
@@ -9,6 +13,20 @@ Something is unclear or does not work? You find answers, known problems and the 
 | [Changelogs](changelogs/index.md) | What changed in every version since the first beta |
 | [About & Credits](about.md) | Who makes the pack, my own mods in it and whose work I use |
 | [Mod List](mod-list.md) | All mods, resource packs and shaders with their versions |
+
+## In a hurry?
+
+| You want to know | Go to |
+|---|---|
+| How much memory the pack needs | [Memory](../start/installation.md#memory) |
+| Why the game does not start | [If the game does not start](../start/installation.md#if-the-game-does-not-start) |
+| How to get more FPS | [More FPS](../interface/graphics-and-performance.md#more-fps) |
+| Why you get no skill points, or cannot find runes | [FAQ](faq.md) |
+| Why your items on the ground are gone | [Death and travel](faq.md#death-and-travel) |
+| How to turn off Renegades or change mana costs on your server | [For server owners](faq.md#for-server-owners) |
+| If a problem is already known | [Known Issues](known-issues.md) |
+| What an update means for your world | [Updates](../start/installation.md#updates) |
+| Which version of a mod is in the pack | [Mod List](mod-list.md) |
 
 ## Report a bug
 

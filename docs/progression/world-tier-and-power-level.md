@@ -1,3 +1,7 @@
+---
+description: "How you raise your World Tier from Haven to Pinnacle, what it changes for monsters and loot, and what the Power Level of an item does."
+---
+
 # World Tier & Power Level
 
 Two numbers decide how good your loot gets. Your **World Tier** makes the world around you harder and its rewards better. The **Power Level** tells you how strong one single item is. This page shows you both, and how they work together.
@@ -12,7 +16,7 @@ The World Tier comes from Apotheosis and belongs to **you**, not to the world. I
 |---:|---|---|
 | 1 | **Haven** | You start here |
 | 2 | **Frontier** | At least **Common** gear in all five slots |
-| 3 | **Ascent** | At least **Uncommon** gear in all five slots, and one defeated Apothic Invader |
+| 3 | **Ascent** | At least **Uncommon** gear in all five slots, and one defeated Apotheosis Invader |
 | 4 | **Summit** | At least **Rare** gear in all five slots, and the defeated Wither |
 | 5 | **Pinnacle** | At least **Epic** gear in all five slots, and the defeated Ender Dragon |
 
@@ -26,7 +30,7 @@ The five slots are helmet, chestplate, leggings, boots and weapon. Better gear a
 4. Open the quest chapter **Rarity & Progression** and claim the reward of the quest. **The reward is what raises your World Tier.**
 
 !!! warning "There is no way back down"
-    You can not switch the World Tier yourself, neither up nor down. Only claim the reward when you feel ready for stronger monsters. The quest does not run away.
+    You cannot switch the World Tier yourself, neither up nor down. Only claim the reward when you feel ready for stronger monsters. The quest does not run away.
 
 ??? question "My crafted armor doesn't count. Why?"
     Crafted gear has no Apotheosis rarity, not even Common. You have two ways to get one:

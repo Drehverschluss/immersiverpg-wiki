@@ -1,3 +1,7 @@
+---
+description: "The way to a full set, all upgrade crystals and templates, Ascension Gems, salvaging old gear, enchantment limits and anvil costs."
+---
+
 # Crafting & Upgrades
 
 You do not have to wait for the perfect drop. This page shows you how to turn the gear you already have into something better: from the first class armor to a full set, from Power Level 1 to 9, and how to enchant it in this pack.
@@ -48,7 +52,7 @@ There are 17 crystals. Each one fits certain classes, and the crystal decides wh
 | **Gravemother's Spore Crystal** | Blightspore (Blightcaller) |
 | **Gravemother's Bone Crystal** | Hexbinder (Blightcaller) |
 
-You can not choose which crystal drops. If you get one for another class, trade it with your friends.
+You cannot choose which crystal drops. If you get one for another class, trade it with your friends.
 
 ### Where crystals come from
 
@@ -60,6 +64,7 @@ You can not choose which crystal drops. If you get one for another class, trade 
 | **Boss Hunt**, finishing a tier with **Gamble** | Tier 4 / 5 / 6: one / one / two |
 | **Boss Hunt**, repeatable bounties from tier 4 on | About 9 % |
 | **End City** treasure | About one chest in five |
+| **End Castle** vaults | About one chest in 25 |
 | **Minibosses** and **monsters** | Very rare, see [The rare rolls](rarities.md#the-rare-rolls) |
 
 Bosses of tier 5 and 6 and their quests are the main source. With luck, a boss even drops a finished [set piece](rarities.md#set-pieces).
@@ -90,7 +95,7 @@ So never use up your last template. Copy it first.
 
 ### Weapons
 
-The weapons of your class go from iron to diamond to netherite, and then to ruby, Aeternium or crystal. The last step needs materials from the Nether and the End, JEI shows every recipe. [Boss weapons](rarities.md#boss-weapons) are another way to improve a netherite weapon. [Uniques](rarities.md#uniques) can not be crafted at all.
+The weapons of your class go from iron to diamond to netherite, and then to ruby, Aeternium or crystal. The last step needs materials from the Nether and the End, JEI shows every recipe. [Boss weapons](rarities.md#boss-weapons) are another way to improve a netherite weapon. [Uniques](rarities.md#uniques) cannot be crafted at all.
 
 ## Raise the Power Level
 
@@ -137,7 +142,7 @@ Put the item and the gem into an anvil. It costs [5 levels](#enchanting-and-the-
 
     High gems are expensive if you build them up from low ones: every level costs four times as much. So break down gear with a high Power Level for high gems, and use low gear for the first levels. A level 1 gem fits nothing, because every item is at least level 1. Four of them make a level 2 gem.
 
-## Take gear apart for materials
+## Salvage gear for materials
 
 Apotheosis has its own **Salvaging Table**. It does not make gems, it gives you **materials** back:
 
@@ -159,7 +164,7 @@ Apotheosis has its own **Salvaging Table**. It does not make gems, it gives you 
 
 ### How many enchantments fit
 
-An item can not hold everything at once. My mod **Modern Enchantments Limiter** sets a limit, and you see it in the tooltip, for example "Enchantments: 2/4".
+An item cannot hold everything at once. My mod **Modern Enchantments Limiter** sets a limit, and you see it in the tooltip, for example "Enchantments: 2/4".
 
 | Item | Enchantments |
 |---|---:|

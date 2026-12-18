@@ -1,3 +1,7 @@
+---
+description: "A tour of your screen: the HUD with its two orbs, health bars, minimap, character screen, tooltips, inventory helpers and the camera."
+---
+
 # HUD & Interface
 
 This page is a tour of your screen: what every part of the HUD means, what the other displays tell you, and how to read your character screen and the tooltips. You also learn how to move and change almost everything.
@@ -17,7 +21,7 @@ All keys are on the page [Controls](../start/controls.md). Here, I only name the
 | **5** | [Health bar](#health-bars) | The life of a creature, right above its head |
 | **6** | Info box | What you are looking at: the block or creature and the mod it comes from |
 | **7** | [Minimap](#the-map) | The land around you, with the time, your position and the biome |
-| **8** | Area Level | How strong monsters are here, see [Read the danger on your screen](../world/dungeons-and-difficulty.md#read-the-danger-on-your-screen) |
+| **8** | Area Level | How strong monsters are here, see [Area Level and zones on your screen](../world/dungeons-and-difficulty.md#area-level-and-zones-on-your-screen) |
 | **9** | Pickup list | What you just picked up and how many of it you have now |
 
 ## The HUD
@@ -147,7 +151,7 @@ These are the settings most players ask for:
 With `/hudscope layout` you open the layout editor. Every part gets a frame with its name.
 
 - **Drag** a part with the left mouse button. It snaps to edges, to the middle and to its old place.
-- **Right-click** a part to detach it from the belt, to reset it or to hide it. The belt, the orbs and the cast bar can not be hidden.
+- **Right-click** a part to detach it from the belt, to reset it or to hide it. The belt, the orbs and the cast bar cannot be hidden.
 - **Arrow keys** move the selected part pixel by pixel.
 - **Undo** takes back your last step, and **Reset All** brings back the layout of the pack.
 
@@ -197,7 +201,7 @@ The chunks you claim have their own map on <kbd>M</kbd>. FTB Chunks also has a m
 | Display | What you see | Mod |
 |---|---|---|
 | **Info box** | At the top of the screen: the block or creature you look at, its tool, its content or its growth. It also knows Create machines, the mining tiers of Silent Gear, and the people and fields of your colony. | Jade with its addons |
-| **Area Level and zone** | Under the minimap: how dangerous this place is | Perilscope, [my mod](../world/dungeons-and-difficulty.md#read-the-danger-on-your-screen) |
+| **Area Level and zone** | Under the minimap: how dangerous this place is | Perilscope, [my mod](../world/dungeons-and-difficulty.md#area-level-and-zones-on-your-screen) |
 | **Boss bars** | New bars at the top of the screen, many bosses have their own design | Enhanced Boss Bars |
 | **Titles** | A large title when you enter a biome, a dimension or the area of a Waystone | Traveler's Titles |
 | **Advancements** | A wide plaque at the top instead of the small box in the corner | Advancement Plaques |
@@ -293,7 +297,7 @@ The last line of a tooltip tells you which keys work:
 
 The whole list, also for Silent Gear items, is under [Reading tooltips](../start/controls.md#reading-tooltips).
 
-### Change the look
+### Change the tooltips
 
 There are four styles, and the pack uses **Hybrid**. To switch while you play, give a key to **Tooltip: style** and **Tooltip: comparison mode** in the key settings. All styles with pictures are in the [wiki of Statscope](https://github.com/Drehverschluss/Statscope/wiki/Styles).
 

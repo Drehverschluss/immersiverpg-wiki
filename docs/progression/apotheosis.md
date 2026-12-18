@@ -1,3 +1,7 @@
+---
+description: "Apotheosis in this pack: affixes, reforging, sigils, sockets, all gems with their values, elites, Invaders and Rogue Spawners."
+---
+
 # Apotheosis in the Pack
 
 **Apotheosis** is the mod behind the colored item names, the gems, the World Tiers and the strong monsters with a name above their head. This page shows you how it is set up in this pack, and lists all gems and the most important affixes.
@@ -11,7 +15,7 @@
 | **Rarity and affixes** | Extra stats and effects on gear | [Below](#affixes) |
 | **Gems and sockets** | Stones you put into your gear | [Below](#gems) |
 | **Reforging** | Gives gear a new rarity and new affixes | [Below](#reforging) |
-| **Salvaging** | Turns gear into materials | [Crafting & Upgrades](crafting-and-upgrades.md#take-gear-apart-for-materials) |
+| **Salvaging** | Turns gear into materials | [Crafting & Upgrades](crafting-and-upgrades.md#salvage-gear-for-materials) |
 | **World Tiers** | Harder monsters, better loot | [World Tier](world-tier-and-power-level.md#world-tier) |
 | **Enchanting** | A stronger Enchanting Table | [Crafting & Upgrades](crafting-and-upgrades.md#enchanting-and-the-anvil) |
 | **Elites and Invaders** | Strong monsters with a name | [Below](#special-enemies) |

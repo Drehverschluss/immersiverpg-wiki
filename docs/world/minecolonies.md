@@ -1,4 +1,8 @@
-![Colony](../assets/images/banner-colony.png){ .wiki-banner width="1800" height="560" }
+---
+description: "Your colony in this pack: first steps, stronger guards, how often raids come, shared recipes and what the MineColonies addons do."
+---
+
+![Colony](../assets/images/banner-colony.webp){ .wiki-banner width="1800" height="560" }
 
 # MineColonies
 
@@ -47,8 +51,8 @@ Monsters in this pack have levels, and normal guards would not stand a chance ag
 
 | | Normal | In this pack |
 |---|---:|---:|
-| Damage of guards | x 1 | **x 2** |
-| Health of guards | x 1 | **x 2.5** |
+| Damage of guards | ×1 | **×2** |
+| Health of guards | ×1 | **×2.5** |
 
 On top of that, **your citizens have a level too.** They get it from the place, like monsters do, and each level gives them 15 % more basic health. The game does not show it. In a colony at area level 7, a normal citizen has 41 health instead of 20.
 

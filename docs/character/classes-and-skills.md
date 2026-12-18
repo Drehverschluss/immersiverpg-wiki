@@ -1,3 +1,7 @@
+---
+description: "All 16 classes and three archer specializations with weapons, spells and armor, plus the skill tree, spell binding and the rules of combat."
+---
+
 # Classes & Skills
 
 This page shows you every class of the pack, how you choose one, how the skill tree works and which rules apply in a fight. All values are the ones the pack really uses.
@@ -79,10 +83,10 @@ Spells have tiers from 2 to 5, and **each book holds one spell per tier**. For m
 | Play another class | Make another book and swap it in the spell book slot | 1 level for the book, plus its spells |
 | Reset your skill tree | Use an **Orb of Oblivion** | The orb, see [below](#reset-your-points) |
 
-You can own the books of several classes and switch between them. Just wait until the spells of the old book are ready again: while one of them is on cooldown, you can not take the book off. After every cast, the book is locked for at least 10 seconds.
+You can own the books of several classes and switch between them. Just wait until the spells of the old book are ready again: while one of them is on cooldown, you cannot take the book off. After every cast, the book is locked for at least 10 seconds.
 
 !!! info "You find gear for every class"
-    The pack does not look at your class when it rolls loot. You will find robes as a Warrior and axes as a Wizard, see [What drops where](../progression/rarities.md#what-drops-where). Keep what you like, trade it with your friends or [take it apart](../progression/crafting-and-upgrades.md#take-gear-apart-for-materials).
+    The pack does not look at your class when it rolls loot. You will find robes as a Warrior and axes as a Wizard, see [What drops where](../progression/rarities.md#what-drops-where). Keep what you like, trade it with your friends or [take it apart](../progression/crafting-and-upgrades.md#salvage-gear-for-materials).
 
 ## Use your spells
 
@@ -378,7 +382,7 @@ These five come from the RPG Series.
     | Set of step 4 | 2 pieces | 4 pieces |
     |---|---|---|
     | Avatar | +10 % Healing Power | Circle of Healing heals 10 % more |
-    | Absolution | +5 % Spell Haste | Penance has 5 % more critical chance |
+    | Absolution | +5 % Spell Haste | Penance has 5 % more Critical Chance |
 
     **Skill tree:** the root and each boost give +1 % Healing Power. The passives are:
 
@@ -480,7 +484,7 @@ These three come from the RPG Series as well. They share the Wizard Staff and th
 
     | Set of step 4 | 2 pieces | 4 pieces |
     |---|---|---|
-    | Scarlet | +10 % Fire Spell Power | Meteor has 5 % more critical chance |
+    | Scarlet | +10 % Fire Spell Power | Meteor has 5 % more Critical Chance |
     | Smouldering | +5 % Spell Critical Chance | Firestorm reaches 1 block further |
 
     **Skill tree:** the root and each boost give +1 % Fire Spell Power. The passives are:
@@ -530,7 +534,7 @@ These three come from the RPG Series as well. They share the Wizard Staff and th
     | Set of step 4 | 2 pieces | 4 pieces |
     |---|---|---|
     | Glacier | +10 % Frost Spell Power | Frost Shield also removes a harmful effect |
-    | Rimeweave | +10 % Spell Critical Damage | Ice Lance deals 25 % more critical damage |
+    | Rimeweave | +10 % Spell Critical Damage | Ice Lance deals 25 % more Critical Damage |
 
     **Skill tree:** the root and each boost give +1 % Frost Spell Power. The passives are:
 
@@ -729,7 +733,7 @@ These six come from the More RPG Classes mods.
 
     | | Either | Or |
     |---|---|---|
-    | 1 | **Blood Fists:** punches can make the target bleed | **Force Release:** arcane hits raise Spell Haste and critical chance |
+    | 1 | **Blood Fists:** punches can make the target bleed | **Force Release:** arcane hits raise Spell Haste and Critical Chance |
     | 2 | **Flying Fists:** a roll makes you punch faster | **Calm Mind:** a roll can shorten your arcane cooldowns |
     | 3 | **Sury's Tenacity:** below 30 % health you get faster and immune to harmful effects | **Sury's Grace:** casting can raise your arcane power |
 
@@ -905,7 +909,7 @@ These six come from the More RPG Classes mods.
 
     | Set of step 4 | 2 pieces | 4 pieces |
     |---|---|---|
-    | Hurricane | +10 % Air Spell Power | Updraft has 5 % more critical chance |
+    | Hurricane | +10 % Air Spell Power | Updraft has 5 % more Critical Chance |
 
     **Skill tree:** the root and each boost give +1 % Air Spell Power. The passives are:
 
@@ -935,7 +939,7 @@ Three ways to specialize as an Archer, each with its own book, armor and path in
     |---:|---|---|
     | 2 | **Dual Shot:** two arrows at once | **Smoldering Arrow:** your next shot explodes and burns |
     | 3 | **Point-Blank Shot:** the closer the target, the further it flies | **Explosive Barrel:** a barrel that blows up near enemies |
-    | 4 | **Pin Down:** the target can not move or jump | **Scorched Earth:** sets a line of ground on fire |
+    | 4 | **Pin Down:** the target cannot move or jump | **Scorched Earth:** sets a line of ground on fire |
 
     **Armor**, values of the full set
 
@@ -1070,15 +1074,15 @@ Here you take what you like, also for several weapons. Each weapon has three nod
     | Weapon | First node | Then either | Or |
     |---|---|---|---|
     | Sword | +5 % Attack Damage | Swift Strikes is ready sooner | Swift Strikes deals more damage |
-    | Axe | +4 % critical chance | Cleave reaches further | Cleave is ready sooner |
+    | Axe | +4 % Critical Chance | Cleave reaches further | Cleave is ready sooner |
     | Dagger | +5 % Attack Damage | Fan of Knives jumps to more targets | Fan of Knives throws more daggers |
-    | Sickle | +4 % critical chance | You are invulnerable during Swipe | Swipe can reset its cooldown |
-    | Mace | +8 % critical damage | Smash can taunt | Smash lowers armor |
+    | Sickle | +4 % Critical Chance | You are invulnerable during Swipe | Swipe can reset its cooldown |
+    | Mace | +8 % Critical Damage | Smash can taunt | Smash lowers armor |
     | Spear | +5 % Attack Damage | Impale pierces through targets | Impale pins the target |
     | Claymore | +5 % Attack Damage | Flurry strikes once more | Flurry raises your Attack Damage |
-    | Great Hammer | +8 % critical damage | Ground Slam can stun | Ground Slam can make your next hit critical |
-    | Glaive | +8 % critical damage | Thrust goes further | Thrust deals more damage |
-    | Double Axe | +4 % critical chance | Whirlwind deals more damage | Whirlwind can hold enemies in place |
+    | Great Hammer | +8 % Critical Damage | Ground Slam can stun | Ground Slam can make your next hit critical |
+    | Glaive | +8 % Critical Damage | Thrust goes further | Thrust deals more damage |
+    | Double Axe | +4 % Critical Chance | Whirlwind deals more damage | Whirlwind can hold enemies in place |
     | Raid Axe | +5 % Attack Damage | Kills with Decapitate heal you | Decapitate can kill weak targets at once, except bosses |
     | Knuckles | +5 % Attack Damage | Burstcrack raises your Attack Damage | Burstcrack bursts a second time |
     | Rapier | +5 % Attack Damage | Kills with Puncture reset it | Puncture raises your Attack Damage |
@@ -1086,8 +1090,8 @@ Here you take what you like, also for several weapons. Each weapon has three nod
     | Crossbow | +5 % Draw Speed | Bolts can weaken | Bolts can explode |
     | Harp Crossbow | +5 % Ranged Damage | Shots can heal friends | Shots can deal extra magic damage |
     | Arcane Staff | Arcane Blast deals more damage | More Arcane Charges | Arcane Charges last longer |
-    | Fire Staff | +4 % critical chance for Pyroblast | Pyroblast explodes 50 % wider | Pyroblast knocks back more |
-    | Frost Staff | +8 % critical damage for Frostbolt | Frostbolt jumps once more | Frostbolt slows longer |
+    | Fire Staff | +4 % Critical Chance for Pyroblast | Pyroblast explodes 50 % wider | Pyroblast knocks back more |
+    | Frost Staff | +8 % Critical Damage for Frostbolt | Frostbolt jumps once more | Frostbolt slows longer |
     | Lightning Staff | Lightning Bolt deals 5 % more damage | Lightning Bolt jumps once more | Lightning Bolt also hits enemies close to the target |
     | Holy Staff | Holy Shock is ready sooner | Holy Shock heals more | Holy Shock explodes on enemies |
     | Aqua Staff | Water Whip gets stronger | Water Whip knocks back more | Water Whip hits around the target |
@@ -1170,7 +1174,7 @@ That is what everyone starts with. Gear, jewelry, affixes and enchantments raise
 Press <kbd>R</kbd> and a direction. A roll takes you about 3 blocks and comes back after 4 seconds.
 
 - You need **more than 3 food icons**, and every roll makes you a little hungrier.
-- You can not roll in the air or while your weapon is still recovering from a swing.
+- You cannot roll in the air or while your weapon is still recovering from a swing.
 - **You are not invulnerable while you roll.** You have to get out of the way of the attack.
 
 Three enchantments make it better:
@@ -1191,8 +1195,8 @@ These enchantments help you on top:
 |---|---|---|
 | **Sharpness** | Melee weapons | +8 % Attack Damage (not the small flat bonus of normal Minecraft) |
 | **Power** | Bows | +8 % Ranged Damage |
-| **Critical Hit** | Weapons | +4 % critical chance |
-| **Critical Impact** | Weapons | +10 % critical damage |
+| **Critical Hit** | Weapons | +4 % Critical Chance |
+| **Critical Impact** | Weapons | +10 % Critical Damage |
 | **Spell Power** | Magic weapons | +5 % Spell Power of all schools |
 | **Spell Haste** | Magic weapons | +4 % Spell Haste |
 | **Spell Volatility** | Magic weapons | +4 % Spell Critical Chance |
@@ -1211,7 +1215,7 @@ Some schools are extra strong against some enemies:
 |---|---|---|
 | **Holy** (Priest, Paladin) | Undead | Damage spells always deal critical hits |
 | **Lightning** | Water monsters, also Drowned | +30 % damage |
-| **Fire** | Monsters from cold places, like Strays, Polar Bears and the Frost Monarch with his army | +30 % critical chance |
+| **Fire** | Monsters from cold places, like Strays, Polar Bears and the Frost Monarch with his army | +30 % Critical Chance |
 | **Frost** | Monsters from hot places, like Blazes and Magma Cubes | +30 % damage |
 | **Frost** | Monsters from cold places, like Strays, Polar Bears and the Frost Monarch with his army | -30 % damage |
 
@@ -1224,7 +1228,7 @@ You can cast next to your friends without fear. These count as **friendly**:
 - cats, allays and minecarts
 - the citizens, visitors and mercenaries of your colony
 
-Area spells, clouds and chain jumps do not hurt them. Only a **direct hit** does, so do not aim at them. Your own pets can not be hurt by your spells at all, and area heals reach everyone who is friendly. Wild animals are not on the list: your fire storm also hits the cows.
+Area spells, clouds and chain jumps do not hurt them. Only a **direct hit** does, so do not aim at them. Your own pets cannot be hurt by your spells at all, and area heals reach everyone who is friendly. Wild animals are not on the list: your fire storm also hits the cows.
 
 You want to fight against each other? Then see [Spells in PvP](../help/faq.md#for-server-owners) in the FAQ.
 

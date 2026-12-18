@@ -1,3 +1,7 @@
+---
+description: "Monster levels, Area Level, zones and the six dungeon tiers, a list of 372 structures by tier, Renegades and the Frostsiege."
+---
+
 # Dungeons & Difficulty
 
 Not every zombie is the same zombie. How strong a monster is depends on where you meet it. This page shows you how the danger is calculated, how to read it on your screen, and which tier every dungeon has.
@@ -158,11 +162,11 @@ This table puts both halves together, the levels and the zone:
 | Tier | Levels | Health | Damage | Armor | XP | Wave |
 |---:|---:|---:|---:|---:|---:|---:|
 | **1** | +5 | - | - | - | - | normal |
-| **2** | +10 | +15 % | +10 % | +0.5 | +20 % | x 1.5 |
-| **3** | +15 | +30 % | +20 % | +1 | +40 % | x 2 |
-| **4** | +20 | +45 % | +30 % | +1.5 | +60 % | x 2.5 |
-| **5** | +25 | +60 % | +40 % | +2 | +80 % | x 3 |
-| **6** | +30 | +75 % | +50 % | +2.5 | +100 % | x 3.5 |
+| **2** | +10 | +15 % | +10 % | +0.5 | +20 % | ×1.5 |
+| **3** | +15 | +30 % | +20 % | +1 | +40 % | ×2 |
+| **4** | +20 | +45 % | +30 % | +1.5 | +60 % | ×2.5 |
+| **5** | +25 | +60 % | +40 % | +2 | +80 % | ×3 |
+| **6** | +30 | +75 % | +50 % | +2.5 | +100 % | ×3.5 |
 
 - **Health** is a part of the basic health of the monster. It is added to the bonus of the level.
 - **Damage** works on everything the monster has: its own damage, the bonus of the level and its weapon.
@@ -190,9 +194,9 @@ I calculated these examples with the rules above, for one player on Haven and th
 ??? note "One example step by step"
     The zombie in the tier 6 dungeon, 3,000 blocks from spawn:
 
-    - **Level:** 1 + 3,000 x 0.0039 = 12.7, rounded down to 12. Plus 30 for the dungeon: **42**.
-    - **Health:** 20 x (1 + 42 x 0.15 + 0.75 for the zone) = **161**.
-    - **Damage:** (3 + 42 x 0.2) x 1.5 for the zone = **17.1**.
+    - **Level:** 1 + 3,000 × 0.0039 = 12.7, rounded down to 12. Plus 30 for the dungeon: **42**.
+    - **Health:** 20 × (1 + 42 × 0.15 + 0.75 for the zone) = **161**.
+    - **Damage:** (3 + 42 × 0.2) × 1.5 for the zone = **17.1**.
 
 Your armor lowers the damage that arrives. Monsters that carry a weapon hit harder than in the table.
 
@@ -336,7 +340,7 @@ Each further player makes all monsters a bit stronger. It counts how many player
 | Damage of monsters | - | +3 % | +6 % | +9 % | +12 % |
 | Health of monsters | - | +5 % | +10 % | +15 % | +20 % |
 
-## Read the danger on your screen
+## Area Level and zones on your screen
 
 The two displays under your minimap come from my mod **Perilscope**:
 

@@ -1,3 +1,7 @@
+---
+description: "Every version of the pack since the first beta with its highlights, the newest at the top."
+---
+
 # Changelogs
 
 Every version of the pack since the first beta, the newest at the top. Each version has its own page with all betas, and long lists like updated mods are folded.

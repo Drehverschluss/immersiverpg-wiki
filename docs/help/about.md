@@ -1,3 +1,7 @@
+---
+description: "Who makes ImmersiveRPG & MineColonies, how it is made, which mods in the pack are mine and whose work I use."
+---
+
 # About & Credits
 
 This page tells you who makes the pack, which of the mods are mine and whose work I use.
@@ -36,7 +40,7 @@ I made these mods for this pack and release them on CurseForge, so you can use t
 | **Statscope** | Sorts item tooltips into clear sections | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/statscope) · [Wiki](https://github.com/Drehverschluss/Statscope/wiki) |
 | **Stormcaller** | Lightning as the fourth school of magic for wizards | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/stormcaller-rpg-series-plus) · [Wiki](https://github.com/Drehverschluss/Stormcaller/wiki) |
 
-I also made four resource packs that are in the pack: [Attribute Icons+Description Collection](https://www.curseforge.com/minecraft/texture-packs/attribute-icons-description-collection), [Fresh Colonists](https://www.curseforge.com/minecraft/texture-packs/fresh-colonists), [More Biome Edition Traveler's Titles](https://www.curseforge.com/minecraft/texture-packs/more-biome-edition-travelers-titles) and **ImmersiveRPG Style**, which gives chests and backpacks the look of the HUD.
+I also made five resource packs that are in the pack: [Attribute Icons+Description Collection](https://www.curseforge.com/minecraft/texture-packs/attribute-icons-description-collection), [Fresh Colonists](https://www.curseforge.com/minecraft/texture-packs/fresh-colonists), [More Biome Edition Traveler's Titles](https://www.curseforge.com/minecraft/texture-packs/more-biome-edition-travelers-titles), **ImmersiveRPG Style**, which gives chests and backpacks the look of the HUD, and **Traveler's Titles Conflict Fix**, which makes two packs with painted titles work together.
 
 ## Credits
 

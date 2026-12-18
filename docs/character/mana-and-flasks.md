@@ -1,3 +1,7 @@
+---
+description: "What spells cost, how you get more mana, mana potions, and how flasks refill in battle, with all tiers, affixes and drop chances."
+---
+
 # Mana & Flasks
 
 Spells and skills cost mana, and flasks keep your life and mana up in a fight. This page shows you what everything costs, how you get more mana, how flasks refill and when a potion is the better choice.
@@ -250,7 +254,7 @@ Only flasks in a flask slot get charges, and both get the full amount.
 | Monster | 2 |
 | Animal without an owner | 1 |
 | **Renegade** | 10 |
-| **Apotheosis elite or invader** | 10 |
+| **Apotheosis elite or Invader** | 10 |
 | **Brutal Boss** | 10 |
 | Miniboss | 15 |
 | Boss | 30 |
@@ -259,12 +263,12 @@ Only flasks in a flask slot get charges, and both get the full amount.
 - So five normal monsters give you one sip back.
 - Kills with arrows, spells, pets and summons count for you as well.
 - Normal monsters and animals give at most 10 charges per second. If your fire storm kills twenty zombies at once, you do not get 40.
-- Renegades, elites, invaders and Brutal Bosses only give charges when you defeat them, not for hits.
+- Renegades, elites, Invaders and Brutal Bosses only give charges when you defeat them, not for hits.
 - Machines, farms and colony guards do not refill your flasks.
 
 ### Better flasks
 
-You can not craft tier 2 to 4, and you can not upgrade a flask to the next tier. You have to find it.
+You cannot craft tier 2 to 4, and you cannot upgrade a flask to the next tier. You have to find it.
 
 **Bosses.** Every boss can drop one flask and one flask template. Minibosses have half the chance.
 
@@ -278,7 +282,7 @@ You can not craft tier 2 to 4, and you can not upgrade a flask to the next tier.
 
 | Enemy | Flask | Template |
 |---|---:|---:|
-| Apotheosis invader | 25 % | 25 % |
+| Apotheosis Invader | 25 % | 25 % |
 | Brutal Boss | 15 % | 25 % |
 | Apotheosis elite | 10 % | 4 % |
 | Renegade | 10 % | 3 % |
@@ -326,7 +330,7 @@ Some examples:
 | **of Stone Skin** | Suffix | 6 to 12 % less damage taken |
 | **of Clean Blood** | Suffix | Removes poison and keeps it away |
 
-The value is rolled when the template drops, and **you can not reroll it**. Better sources give better values. All 17 affixes are in the [wiki of Flaskborne](https://github.com/Drehverschluss/Flaskborne/wiki/Affixes).
+The value is rolled when the template drops, and **you cannot reroll it**. Better sources give better values. All 17 affixes are in the [wiki of Flaskborne](https://github.com/Drehverschluss/Flaskborne/wiki/Affixes).
 
 ### Shards, beads and quality
 

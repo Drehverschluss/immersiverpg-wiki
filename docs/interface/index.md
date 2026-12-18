@@ -1,3 +1,7 @@
+---
+description: "What is on your screen, and how you make the game look and run the way you like: HUD, tooltips, shader, far view and FPS."
+---
+
 # Interface & Graphics
 
 These pages show you what is on your screen, and how to make the game look and run the way you like. Everything is already set up, so you only need them if you are curious or want to change something.

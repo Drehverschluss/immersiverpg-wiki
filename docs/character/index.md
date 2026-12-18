@@ -1,4 +1,8 @@
-![RPG](../assets/images/banner-rpg.png){ .wiki-banner width="1800" height="560" }
+---
+description: "Everything about your hero: classes, skill tree, mana, flasks and what happens when you die."
+---
+
+![RPG](../assets/images/banner-rpg.webp){ .wiki-banner width="1800" height="560" }
 
 # Character
 

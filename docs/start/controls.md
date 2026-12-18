@@ -1,3 +1,7 @@
+---
+description: "All keys of the pack sorted by topic: character screen, skill tree, dodge roll, spells, flasks, map, storage, camera and how to change them."
+---
+
 # Controls
 
 This page lists the keys the pack comes with, sorted by what you want to do. All of them are the pack's own defaults, and you can change every single one.

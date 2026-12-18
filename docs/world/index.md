@@ -1,4 +1,8 @@
-![World Generation](../assets/images/banner-world-generation.png){ .wiki-banner width="1800" height="560" }
+---
+description: "The world of the pack: bosses in six tiers, dungeons and monster levels, and your own colony with MineColonies."
+---
+
+![World Generation](../assets/images/banner-world-generation.webp){ .wiki-banner width="1800" height="560" }
 
 # World
 
@@ -22,7 +26,7 @@ These pages are about what is waiting for you out there, and about the place you
 | What you get from Boss Hunt | [Boss Hunt](bosses.md#boss-hunt) |
 | Why monsters hit so hard | [What makes a monster strong](dungeons-and-difficulty.md#what-makes-a-monster-strong) |
 | Why it is so dangerous down in the mine | [The level of the place](dungeons-and-difficulty.md#the-level-of-the-place) |
-| What Area Level and Dungeon 3 mean | [Read the danger on your screen](dungeons-and-difficulty.md#read-the-danger-on-your-screen) |
+| What Area Level and Dungeon 3 mean | [Area Level and zones on your screen](dungeons-and-difficulty.md#area-level-and-zones-on-your-screen) |
 | Which tier a dungeon has | [All dungeons by tier](dungeons-and-difficulty.md#all-dungeons-by-tier) |
 | Who the human-looking enemies are | [Renegades](dungeons-and-difficulty.md#renegades) |
 | What happened to you in the snow | [The Eternal Frostsiege](dungeons-and-difficulty.md#the-eternal-frostsiege) |
@@ -30,4 +34,4 @@ These pages are about what is waiting for you out there, and about the place you
 | What the MineColonies addons do | [The addons](minecolonies.md#the-addons) |
 
 !!! tip "Where to start"
-    Stay close to spawn until you wear the second armor of your class. Then look for the bosses of tier 1, they live closest to you.
+    Stay close to spawn until you have iron weapons and wear the first armor of your class. Then look for the bosses of tier 1, they live closest to you.

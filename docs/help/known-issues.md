@@ -1,3 +1,7 @@
+---
+description: "Problems I already know about in the current version of the pack, and what you can do until they are fixed."
+---
+
 # Known Issues
 
 These are the problems I know about in **v0.10.0-Beta**, and what you can do until they are fixed. Yours is not here? Please tell me in the bug reports forum on [Discord](https://discord.gg/Gv7RK8czWy).

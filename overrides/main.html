@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{#- The home page only shows the name of the wiki in the browser tab, all other pages keep "Page - Wiki" -#}
+{% block htmltitle %}
+  {% if page and page.url == "" %}
+    <title>{{ config.site_name }}</title>
+  {% else %}
+    {{ super() }}
+  {% endif %}
+{% endblock %}

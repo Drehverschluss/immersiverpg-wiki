@@ -1,3 +1,7 @@
+---
+description: "Your first hours in the pack: starter kit, first steps, monster levels, World Tiers, flasks, what happens when you die and how to get stronger."
+---
+
 # Getting Started
 
 This page takes you through your first hours: what you get, what to do first, why monsters hit so hard and how you get stronger. The short version: **read the quests.** The quest book explains almost everything, and nearly every quest gives you XP.
@@ -99,13 +103,13 @@ You can move, resize and restyle the displays with <kbd>Numpad /</kbd>. They com
 
 ## World Tier
 
-**Haven** is something else: it is your **World Tier**. The Area Level belongs to the place, the World Tier belongs to you. There are five of them, and each one makes the world around you harder and your rewards better.
+Your **World Tier** is something else. The Area Level belongs to the place, the World Tier belongs to you. There are five of them, you start on **Haven**, and each one makes the world around you harder and your rewards better.
 
 | World Tier | What you need |
 |---|---|
 | **Haven** | You start here |
 | **Frontier** | An item with at least Common rarity in all five slots |
-| **Ascent** | At least Uncommon in all five slots, and one defeated Apothic Invader |
+| **Ascent** | At least Uncommon in all five slots, and one defeated Apotheosis Invader |
 | **Summit** | At least Rare in all five slots, and the defeated Wither |
 | **Pinnacle** | At least Epic in all five slots, and the defeated Ender Dragon |
 
@@ -157,7 +161,7 @@ Everything about the five tiers and the Power Level is on the page [World Tier &
 
 **Pick your fights.** Two kinds of enemies are much stronger than normal ones:
 
-- monsters with a name above their head, the elites and invaders of Apotheosis
+- monsters with a name above their head, the elites and Invaders of Apotheosis
 - **Renegades**, human-looking enemies with a class and its abilities
 
 Leave them alone at the start. Later, they are a good source of loot.

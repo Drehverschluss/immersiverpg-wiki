@@ -1,3 +1,7 @@
+---
+description: "Answers to the questions I get most often: RAM, FPS, strong monsters, skill points, World Tier, flasks, runes, graves and servers."
+---
+
 # FAQ
 
 These are the questions I get asked most often, sorted by topic. Click a question to open the answer. If you are new to the pack, [Getting Started](../start/getting-started.md) is the better place to begin.
@@ -59,7 +63,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
     If you use **Sprint: Toggle**, every sip also toggles sprinting. Then you might want to move the flask keys to <kbd>Alt</kbd> + <kbd>1</kbd> and <kbd>Alt</kbd> + <kbd>2</kbd>.
 
 ??? question "Where do I get better flasks and flask templates?"
-    You craft flasks of tier 1. Better flasks and flask templates drop from [bosses](../world/bosses.md), Renegades, Brutal Bosses and Apotheosis elites and invaders, and they lie in chests, more often in big structures. The harder the place, the better the flask and the stronger the template. Details are in the [wiki of Flaskborne](https://github.com/Drehverschluss/Flaskborne/wiki/Where-Flasks-Come-From).
+    You craft flasks of tier 1. Better flasks and flask templates drop from [bosses](../world/bosses.md), Renegades, Brutal Bosses and Apotheosis elites and Invaders, and they lie in chests, more often in big structures. The harder the place, the better the flask and the stronger the template. Details are in the [wiki of Flaskborne](https://github.com/Drehverschluss/Flaskborne/wiki/Where-Flasks-Come-From).
 
 ??? question "Can I reroll an affix on my flask?"
     No. Its value is rolled when the template drops and never changes. A new template replaces the affix of the same kind (prefix or suffix), and the rest of the flask stays. Templates you do not need break down into Flask Shards.
@@ -113,7 +117,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
 ??? question "The game crashed when I picked up a villager, and now my world doesn't load anymore"
     This is fixed since v0.10.0-Beta, so please update the pack.
 
-    It only happened in older versions, if you had hidden layers in First-person Model, for example armor in first person. If you can not update yet, clear the hidden layers in the settings of First-person Model, or set `"hiddenLayers": []` in `config/firstperson.json`. Then the world loads again.
+    It only happened in older versions, if you had hidden layers in First-person Model, for example armor in first person. If you cannot update yet, clear the hidden layers in the settings of First-person Model, or set `"hiddenLayers": []` in `config/firstperson.json`. Then the world loads again.
 
 ## For server owners
 
