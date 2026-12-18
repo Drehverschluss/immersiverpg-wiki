@@ -21,7 +21,7 @@ The line with the stars shows the rarity of an item. What it means depends on on
 
 So a Netherite Claymore without affixes is always Legendary. If you find one with Rare affixes, it says Rare. It is still the same strong claymore, so do not throw it away because of three stars.
 
-**Uniques and Mythicals are the exception.** They always stay Unique or Mythical, with or without affixes. To see how good the affixes of such an item are, look at the color of its name. A few other items with six stars do not keep them when they get affixes, for example the Soul Elytra and the Prismarine Chestplate.
+**Uniques and Mythicals are the exception.** They always stay Unique or Mythical, with or without affixes. To see how good the affixes of such an item are, look at the color of its name.
 
 ![An Aeternium Claymore with Rare affixes: blue name, but still six stars](../assets/images/progression/mythical-affixes.png){ width="540" height="420" loading=lazy }
 
