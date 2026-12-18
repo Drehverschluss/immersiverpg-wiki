@@ -1,0 +1,103 @@
+# Configuration of the ImmersiveRPG & MineColonies wiki
+# Docs: https://zensical.org/docs/setup/basics/
+
+[project]
+site_name = "ImmersiveRPG & MineColonies Wiki"
+site_url = "https://drehverschluss.github.io/immersiverpg-wiki/"
+site_description = "The official wiki for ImmersiveRPG & MineColonies, a NeoForge 1.21.1 modpack that combines a deep RPG system with living colonies and expanded world generation."
+site_author = "Dr3hverschluss"
+copyright = """
+&copy; 2026 Dr3hverschluss<br>
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+"""
+
+# Colors and fonts are set in this file only
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Start" = [
+    { "Start" = "start/index.md" },
+    { "Installation & Requirements" = "start/installation.md" },
+    { "Getting Started" = "start/getting-started.md" },
+    { "Controls" = "start/controls.md" },
+  ] },
+  { "Character" = [
+    { "Character" = "character/index.md" },
+    { "Classes & Skills" = "character/classes-and-skills.md" },
+    { "Mana & Flasks" = "character/mana-and-flasks.md" },
+    { "Death & Graves" = "character/death-and-graves.md" },
+  ] },
+  { "Loot & Progression" = [
+    { "Loot & Progression" = "progression/index.md" },
+    { "World Tier & Power Level" = "progression/world-tier-and-power-level.md" },
+    { "Rarities, Uniques & Mythicals" = "progression/rarities.md" },
+    { "Crafting & Upgrades" = "progression/crafting-and-upgrades.md" },
+    { "Apotheosis in the Pack" = "progression/apotheosis.md" },
+  ] },
+  { "World" = [
+    { "World" = "world/index.md" },
+    { "Bosses" = "world/bosses.md" },
+    { "Dungeons & Difficulty" = "world/dungeons-and-difficulty.md" },
+    { "MineColonies" = "world/minecolonies.md" },
+  ] },
+  { "Interface & Graphics" = [
+    { "Interface & Graphics" = "interface/index.md" },
+    { "HUD & Interface" = "interface/hud-and-interface.md" },
+    { "Graphics & Performance" = "interface/graphics-and-performance.md" },
+  ] },
+  { "Server" = [
+    { "Server Setup" = "server/index.md" },
+  ] },
+  { "Help" = [
+    { "Help" = "help/index.md" },
+    { "FAQ" = "help/faq.md" },
+    { "Known Issues" = "help/known-issues.md" },
+    { "Changelogs" = "help/changelogs/index.md" },
+    { "About & Credits" = "help/about.md" },
+  ] },
+]
+
+[project.theme]
+language = "en"
+logo = "assets/images/logo.png"
+favicon = "assets/images/favicon.png"
+# No Google Fonts, the local fonts are loaded in extra.css
+font = false
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.tabs",
+  "navigation.top",
+  "search.highlight",
+  "search.suggest",
+]
+
+# Dark only, no toggle
+[project.theme.palette]
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+
+[[project.extra.social]]
+icon = "simple/curseforge"
+link = "https://www.curseforge.com/minecraft/modpacks/immersiverpg-minecolonies"
+name = "ImmersiveRPG & MineColonies on CurseForge"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/discord"
+link = "https://discord.gg/Gv7RK8czWy"
+name = "Join the Discord"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true

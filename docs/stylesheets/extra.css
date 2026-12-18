@@ -1,0 +1,197 @@
+/* ImmersiveRPG & MineColonies wiki: all colors and fonts live in this file */
+
+/* ---------- Fonts (SIL Open Font License, see assets/fonts) ---------- */
+
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Inter";
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("../assets/fonts/inter-latin-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Cinzel";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../assets/fonts/cinzel-latin.woff2") format("woff2");
+}
+
+:root {
+  --md-text-font: "Inter";
+  --wiki-heading-font: "Cinzel", "Times New Roman", serif;
+}
+
+/* ---------- Colors ---------- */
+
+[data-md-color-scheme="slate"] {
+  --wiki-bg: #15131f;
+  --wiki-bar: #1d1a2b;
+  --wiki-border: #322d47;
+  --wiki-gold: #d7a447;
+  --wiki-gold-dark: #c08936;
+  --wiki-accent: #5edcfe;
+  --wiki-warning: #e23638;
+
+  --md-hue: 250;
+  --md-default-bg-color: var(--wiki-bg);
+  --md-default-fg-color: #e6e3ee;
+
+  --md-primary-fg-color: var(--wiki-gold);
+  --md-primary-fg-color--light: var(--wiki-gold);
+  --md-primary-fg-color--dark: var(--wiki-gold-dark);
+  --md-primary-bg-color: var(--wiki-bg);
+  --md-accent-fg-color: var(--wiki-accent);
+  --md-accent-fg-color--transparent: #5edcfe1a;
+  --md-typeset-a-color: var(--wiki-gold);
+
+  /* Search dialog, RGB channels of the colors above */
+  --color-background: 21 19 31;
+  --color-background-subtle: 29 26 43;
+  --color-backdrop: 12 11 18;
+}
+
+/* ---------- Header and tabs ---------- */
+
+[data-md-color-scheme="slate"] .md-header,
+[data-md-color-scheme="slate"] .md-tabs {
+  color: var(--wiki-gold);
+  background-color: var(--wiki-bar);
+}
+
+[data-md-color-scheme="slate"] .md-header__title {
+  font-family: var(--wiki-heading-font);
+  font-weight: 700;
+  letter-spacing: 0;
+  color: var(--wiki-gold);
+}
+
+.md-header__button.md-logo img {
+  height: 1.7rem;
+}
+
+/* Empty slot for a repository link, would push the search away from the right edge */
+.md-header__source {
+  display: none;
+}
+
+.md-tabs__link {
+  opacity: 1;
+}
+
+.md-tabs__link:focus,
+.md-tabs__link:hover,
+.md-tabs__item--active .md-tabs__link {
+  color: var(--wiki-accent);
+}
+
+.md-tabs__item--active {
+  border-bottom: 0.1rem solid var(--wiki-accent);
+}
+
+/* ---------- Sidebar ---------- */
+
+.md-nav__item .md-nav__link--active,
+.md-nav__link[href]:focus,
+.md-nav__link[href]:hover {
+  color: var(--wiki-accent);
+}
+
+/* ---------- Text ---------- */
+
+[data-md-color-scheme="slate"] .md-typeset :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--wiki-heading-font);
+  letter-spacing: 0;
+  color: var(--wiki-gold);
+}
+
+/* Subtle underline in gold, full accent color on hover */
+.md-typeset a {
+  text-decoration-color: #d7a44766;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 125ms, text-decoration-color 125ms;
+}
+
+.md-typeset a:is(:focus, :hover) {
+  text-decoration-color: var(--wiki-accent);
+}
+
+/* Warnings are red, all other boxes keep their own color */
+.md-typeset :is(.admonition, details):is(.warning, .danger) {
+  background-color: #e2363826;
+  border-left: 0.2rem solid var(--wiki-warning);
+}
+
+.md-typeset :is(.warning, .danger) > :is(.admonition-title, summary)::before {
+  background-color: var(--wiki-warning);
+}
+
+/* ---------- Banners, buttons and cards ---------- */
+
+.md-typeset .wiki-banner {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.4rem;
+}
+
+.md-typeset .md-button {
+  color: var(--wiki-gold);
+  background-color: var(--wiki-bar);
+  border: 0.05rem solid var(--wiki-gold-dark);
+}
+
+.md-typeset .md-button--primary {
+  color: var(--wiki-bg);
+  background-color: var(--wiki-gold);
+  border-color: var(--wiki-gold);
+}
+
+.md-typeset .md-button:is(:focus, :hover) {
+  color: var(--wiki-accent);
+  border-color: var(--wiki-accent);
+  opacity: 1;
+}
+
+.md-typeset .md-button--primary:is(:focus, :hover) {
+  color: var(--wiki-bg);
+  background-color: var(--wiki-accent);
+}
+
+/* Four cards per row on wide screens */
+.md-typeset .grid.cards {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+
+.md-typeset .grid.cards > ul > li {
+  background-color: var(--wiki-bar);
+  border-color: var(--wiki-border);
+}
+
+.md-typeset .grid.cards > ul > li:is(:focus-within, :hover) {
+  border-color: var(--wiki-accent);
+}
+
+/* Card titles are only underlined on hover */
+.md-typeset .grid.cards > ul > li > p:first-child a:not(:focus, :hover) {
+  text-decoration: none;
+}
+
+.md-typeset .grid.cards .twemoji {
+  color: var(--wiki-gold);
+}
+
+/* Hidden page title on the home page, the banner shows it already */
+.md-visually-hidden .headerlink {
+  display: none;
+}

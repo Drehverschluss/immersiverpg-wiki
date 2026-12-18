@@ -1,0 +1,13 @@
+### Zensical ###
+site/
+.cache/
+
+### Python ###
+.venv/
+__pycache__/
+
+### Lokale Projekt-Ordner (nicht im Repo) ###
+CLAUDE.md
+.claude/
+Konzept/
+*-Prompt.txt
