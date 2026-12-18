@@ -23,6 +23,8 @@ These are the questions I get asked most often, sorted by topic. Click a questio
 
     Then check that the pack has enough [memory](../start/installation.md#memory) and add the [Java arguments](../start/installation.md#java-arguments).
 
+    The whole list, with Distant Horizons and the video settings, is under [More FPS](../interface/graphics-and-performance.md#more-fps).
+
 ## Getting stronger
 
 ??? question "Monsters hit really hard, even in level 1 areas. Is that normal?"
@@ -97,6 +99,9 @@ These are the questions I get asked most often, sorted by topic. Click a questio
 ??? question "Why can everyone open my grave?"
     Graves are open right away, and there is no Grave Key. Death should cost you something, so you have to make your own way back. On the other hand, your friends can get your things for you.
 
+??? question "My items on the ground are gone"
+    About every 10 minutes, the mod DarkTimer clears all dropped items in the world, so they do not slow down the game. A "dark mage" warns you in the chat 10 minutes, 1 minute and 10 seconds before. Pick up what you need in time, and put it into a chest. Your grave is safe.
+
 ??? question "How do I travel fast?"
     Build **Waystones** and activate the ones you find. Traveling between them costs XP levels: the further, the more, but never more than 27. Going to another dimension always costs 27. With a **Return Scroll** or a **Warp Scroll**, the trip is free.
 
@@ -129,7 +134,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
 
     For single spells, you need a small datapack. `/runelessrpg cost <spell>` shows you the full calculation. Everything else is in the [wiki of RunelessRPG](https://github.com/Drehverschluss/RunelessRPG/wiki/Spell-Costs).
 
-<!-- link: ../server/index.md (Phase 5) -->
+Everything about your own server, from the first start to updates, is on the page [Server Setup](../server/index.md).
 
 ## Questions about my mods
 

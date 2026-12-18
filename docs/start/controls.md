@@ -68,7 +68,6 @@ The normal inventory is still there on <kbd>Shift</kbd> + <kbd>E</kbd>. You can 
 | <kbd>E</kbd> | Character screen |
 | <kbd>Shift</kbd> + <kbd>E</kbd> | Inventory |
 | <kbd>K</kbd> | Skill tree |
-| <kbd>H</kbd> | Accessories screen |
 | <kbd>Y</kbd> | Party menu |
 | <kbd>Ctrl</kbd> + <kbd>T</kbd> | Shows your World Tier and what each tier means |
 | <kbd>Ctrl</kbd> + <kbd>P</kbd> | Paraglider settings |

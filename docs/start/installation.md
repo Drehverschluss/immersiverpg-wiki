@@ -64,15 +64,9 @@ The window can look frozen during that time. Let it work, and do not close it. C
 
 The pack comes with the shader **Complementary Unbound** with **Euphoria Patches**. It is already turned on and set to the **Popular** preset with colored light.
 
-Press <kbd>O</kbd> in the game to open the shader screen. There you can:
+Does your game not run smoothly? Then start with the shader, because it makes the biggest difference. Press <kbd>O</kbd>, and click **Shaders: Enabled** to turn it off.
 
-- **Turn shaders off or on** with the **Shaders** button at the top of the list.
-- **Choose another profile:** open **Shader Pack Settings** and pick a **Profile**, for example **High**. This also turns off the colored light, which costs the most FPS.
-- **Choose another Euphoria preset** under **Configure Euphoria Patches → Visual Settings**.
-
-If your game does not run smoothly, start with the shader. It makes the biggest difference.
-
-<!-- link: ../interface/graphics-and-performance.md (Phase 5) -->
+If you want to keep it, a lighter [profile](../interface/graphics-and-performance.md#shader-profiles) already helps a lot. All tips for a smooth game are under [More FPS](../interface/graphics-and-performance.md#more-fps).
 
 ## Distant Horizons
 
@@ -93,9 +87,9 @@ If you want a wide view from the start, you can generate an area in advance with
 
     - The radius is in **blocks**.
     - `/chunky progress` shows how far it is, `/chunky pause` stops it and `/chunky continue` goes on.
-    - For very large areas, restart the game or the server every 40,000 to 50,000 chunks. Chunky continues where it stopped.
+    - For very large areas, restart the game every 40,000 to 50,000 chunks. Chunky continues where it stopped.
 
-<!-- link: ../interface/graphics-and-performance.md (Phase 5), ../server/index.md (Phase 5) -->
+How far you see and how to change it is under [The far view](../interface/graphics-and-performance.md#the-far-view). For a server, there are more tips under [Generate the world in advance](../server/index.md#generate-the-world-in-advance).
 
 ## Updates
 

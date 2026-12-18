@@ -53,7 +53,7 @@ What is different about colonies in this pack is on the page [MineColonies](../w
 - **Icons with a red frame next to the blue orb:** bad effects on you.
 - **Colored rings around the orbs:** hunger on the red one, stamina on the blue one, or your air under water.
 
-<!-- link: ../interface/hud-and-interface.md (Phase 5) -->
+What every part of your screen means, and how you move or change it, is on the page [HUD & Interface](../interface/hud-and-interface.md).
 
 ## Monsters and their level
 
