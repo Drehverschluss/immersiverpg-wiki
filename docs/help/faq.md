@@ -26,7 +26,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
 ## Getting stronger
 
 ??? question "Monsters hit really hard, even in level 1 areas. Is that normal?"
-    Yes, at the very start. Many monsters carry weapons or have a class with their own attacks, so even level 1 monsters hurt until you have better gear. The level of a monster depends on the place: it rises with the distance to spawn, and much faster below sea level. More under [Monsters and their level](../start/getting-started.md#monsters-and-their-level).
+    Yes, at the very start. Many monsters carry weapons or have a class with their own attacks, so even level 1 monsters hurt until you have better gear. The level of a monster depends on the place: it rises with the distance to spawn, and much faster below sea level. More under [Monsters and their level](../start/getting-started.md#monsters-and-their-level), and all the rules are on the page [Dungeons & Difficulty](../world/dungeons-and-difficulty.md).
 
 ??? question "How do I get stronger?"
     Follow the quest chapter of your class, get the second armor tier of your class, spend your skill points, and wear rings, necklaces and flasks. Roll out of the way instead of trading blows. All tips are under [How to get stronger](../start/getting-started.md#how-to-get-stronger).
@@ -45,7 +45,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
     No. You raise it by claiming the reward of the matching quest in **Rarity & Progression**, and there is no way back down. <kbd>Ctrl</kbd> + <kbd>T</kbd> only shows you the tiers. So wait with the reward until you feel ready.
 
 ??? question "I need Wither Bones for Heart Canisters, but the Nether kills me"
-    The Nether starts at level 35, so it is meant for later, once you have better armor, jewelry and some enchantments. 3 bones and 1 Wither Skeleton Skull make 6 Wither Bones, and the skulls drop from Wither Skeletons in Nether fortresses.
+    The Nether starts at level 35, so it is meant for later, once you have better armor, jewelry and some enchantments. 3 bones and 1 Wither Skeleton Skull make 6 Wither Bones, and the skulls drop from Wither Skeletons in Nether fortresses. How strong they are there is in the [examples](../world/dungeons-and-difficulty.md#examples).
 
     With Create, there is an optional early way: haunting turns cobblestone into blackstone, and Crushing Wheels turn blackstone into a skull about once in 100 tries. You do not need it to get stronger, the canisters can wait.
 
@@ -57,7 +57,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
     If you use **Sprint: Toggle**, every sip also toggles sprinting. Then you might want to move the flask keys to <kbd>Alt</kbd> + <kbd>1</kbd> and <kbd>Alt</kbd> + <kbd>2</kbd>.
 
 ??? question "Where do I get better flasks and flask templates?"
-    You craft flasks of tier 1. Better flasks and flask templates drop from bosses, Renegades, Brutal Bosses and Apotheosis elites and invaders, and they lie in chests, more often in big structures. The harder the place, the better the flask and the stronger the template. Details are in the [wiki of Flaskborne](https://github.com/Drehverschluss/Flaskborne/wiki/Where-Flasks-Come-From).
+    You craft flasks of tier 1. Better flasks and flask templates drop from [bosses](../world/bosses.md), Renegades, Brutal Bosses and Apotheosis elites and invaders, and they lie in chests, more often in big structures. The harder the place, the better the flask and the stronger the template. Details are in the [wiki of Flaskborne](https://github.com/Drehverschluss/Flaskborne/wiki/Where-Flasks-Come-From).
 
 ??? question "Can I reroll an affix on my flask?"
     No. Its value is rolled when the template drops and never changes. A new template replaces the affix of the same kind (prefix or suffix), and the rest of the flask stays. Templates you do not need break down into Flask Shards.
@@ -87,7 +87,7 @@ These are the questions I get asked most often, sorted by topic. Click a questio
     Tools, weapons and armor are not destroyed in this pack. They lose some of their stats while they wear out, and at 0 durability they stop working. Repair them on an anvil with their material, and they are as good as before. Only the normal wooden shield still breaks for good.
 
 ??? question "Who are these human-looking enemies that hit so hard?"
-    **Renegades**, a mod I made for this pack. They are rare adventurers with a class and its abilities, and even at level 1 they are a real fight. When you beat them, they drop parts of their gear. Right now they all use the default skin, and most of their look comes from the armor they wear.
+    **Renegades**, a mod I made for this pack. They are rare adventurers with a class and its abilities, and even at level 1 they are a real fight. When you beat them, they drop parts of their gear. Right now they all use the default skin, and most of their look comes from the armor they wear. More about them is under [Renegades](../world/dungeons-and-difficulty.md#renegades).
 
 ## Death and travel
 

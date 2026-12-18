@@ -64,7 +64,7 @@ You can not choose which crystal drops. If you get one for another class, trade 
 
 Bosses of tier 5 and 6 and their quests are the main source. With luck, a boss even drops a finished [set piece](rarities.md#set-pieces).
 
-<!-- link: ../world/bosses.md (Phase 4) -->
+Where you find the bosses of each tier is on the page [Bosses](../world/bosses.md#all-bosses).
 
 ### Where templates come from
 

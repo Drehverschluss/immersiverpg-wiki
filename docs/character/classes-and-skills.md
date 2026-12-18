@@ -135,7 +135,7 @@ Pick your class from the tabs. For every class you find its weapons, the spells 
 !!! note "How to read the armor tables"
     The values are for the **full set** of four pieces, without enchantments, affixes and [Power Level](../progression/world-tier-and-power-level.md#power-level). Step 1 and 2 are crafted, step 3 is the netherite upgrade. For step 4 you use a piece of step 2 or 3 with a special template and a rare crystal at the Smithing Table. Both are rare loot, see [From the first robe to a full set](../progression/crafting-and-upgrades.md#from-the-first-robe-to-a-full-set). The second piece and the fourth piece of a step 4 set give an extra bonus.
 
-<!-- link: ../world/bosses.md (Phase 4) -->
+The crystals come from bosses, starting with boss tier 3. With luck, such a boss even drops a finished set piece. Which boss has which tier is on the page [Bosses](../world/bosses.md#all-bosses).
 
 <!-- class details: start -->
 
@@ -1137,7 +1137,7 @@ Monsters that spawn near you get **half a level for every point you have spent**
 
 This bonus never lifts monsters above the limit of their dimension, for example level 40 in the Overworld. So you feel it most close to spawn. Points you have not spent do not count. More about monster levels is in [Getting Started](../start/getting-started.md#monsters-and-their-level).
 
-<!-- link: ../world/dungeons-and-difficulty.md (Phase 4) -->
+Everything else that makes monsters stronger is on the page [Dungeons & Difficulty](../world/dungeons-and-difficulty.md#what-makes-a-monster-strong).
 
 ## Rules of combat
 

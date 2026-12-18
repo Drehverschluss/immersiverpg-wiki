@@ -61,7 +61,7 @@ Press <kbd>Ctrl</kbd> + <kbd>T</kbd> to open the World Tier screen. The big name
 - A monster takes the World Tier of the player who is closest to it when it spawns. So if you are on Haven and travel with a friend on Summit, some of the monsters around you will be much tougher.
 - Your World Tier does not change the **level** of monsters. That depends on the place, see [Monsters and their level](../start/getting-started.md#monsters-and-their-level).
 
-<!-- link: ../world/dungeons-and-difficulty.md (Phase 4) -->
+Everything that makes monsters stronger is on the page [Dungeons & Difficulty](../world/dungeons-and-difficulty.md).
 
 ### You
 
@@ -191,7 +191,7 @@ The tier of a dungeon is shown on your HUD when you enter it, and the **Explorer
 | **Summit** | 4 | 5 | 5 | 5 | 5 | 6 | 7 or 8 |
 | **Pinnacle** | 5 | 6 | 6 | 6 | 6 | 6 | 7 or 8 |
 
-<!-- link: ../world/bosses.md (Phase 4) -->
+Which boss has which tier is on the page [Bosses](../world/bosses.md#all-bosses).
 
 ??? note "Three examples"
     - You are on **Haven** and defeat a level 12 zombie in a forest: level 12 gives 1, Haven gives 1, the forest gives 1. The drop has **Power Level 1**.

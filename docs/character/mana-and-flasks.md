@@ -304,7 +304,7 @@ Here the tier depends on the level of the enemy and on your [World Tier](../prog
 
 In some big structures, the real chance is a bit lower, because their chests hold only a limited number of items.
 
-<!-- link: ../world/bosses.md (Phase 4), ../world/dungeons-and-difficulty.md (Phase 4) -->
+Where the bosses are is on the page [Bosses](../world/bosses.md#all-bosses), and which structure is how dangerous is on the page [Dungeons & Difficulty](../world/dungeons-and-difficulty.md#all-dungeons-by-tier).
 
 ### Affixes
 

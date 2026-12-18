@@ -33,7 +33,7 @@ There is no wrong class, so pick the one that sounds like fun. If you would rath
 
 All classes with their weapons, spells and armor are on the page [Classes & Skills](../character/classes-and-skills.md). All chapters and a recommended order are on the page [Quest Chapters](quest-chapters.md).
 
-<!-- link: ../world/minecolonies.md (Phase 4) -->
+What is different about colonies in this pack is on the page [MineColonies](../world/minecolonies.md).
 
 ## Your screen
 
@@ -82,7 +82,7 @@ A few things come on top:
 
 The quest chapter **Peril & Power** explains all of this in detail.
 
-<!-- link: ../world/dungeons-and-difficulty.md (Phase 4) -->
+The exact rules, examples and the tier of every dungeon are on the page [Dungeons & Difficulty](../world/dungeons-and-difficulty.md).
 
 ## The two displays under the minimap
 

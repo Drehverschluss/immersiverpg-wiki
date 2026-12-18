@@ -13,10 +13,13 @@ The line with the stars shows the rarity of an item. What it means depends on on
 | **What the stars tell you** | What **kind** of item this is | How good the **affixes** of this one item are |
 | **Where it comes from** | Every kind of item has a fixed rarity | Apotheosis rolls it for each item |
 | **Can it change?** | No. Every Netherite Claymore is Legendary | Yes, when you reforge the item |
+| **Mythical and Unique items** | Mythical has 6 stars, Unique has 7 | They keep their 6 or 7 stars, no matter which affixes they have |
 
 So a Netherite Claymore without affixes is always Legendary. If you find one with Rare affixes, it says Rare. It is still the same strong claymore, so do not throw it away because of three stars.
 
-**Uniques are the exception.** They always stay Unique, with or without affixes.
+**Uniques and Mythicals are the exception.** They always stay Unique or Mythical, with or without affixes. To see how good the affixes of such an item are, look at the color of its name.
+
+![An Aeternium Claymore with Rare affixes: blue name, but still six stars](../assets/images/progression/mythical-affixes.png){ width="540" height="420" loading=lazy }
 
 ### Items without affixes
 
@@ -141,7 +144,7 @@ So a normal monster on Haven drops a Unique about once in 12,500 fights, an Inva
 - **Apotheosis Invaders** always drop an item with affixes. You meet them from Frontier on.
 - All special enemies can drop **flasks and flask templates**, normal monsters never do.
 
-<!-- link: ../world/dungeons-and-difficulty.md (Phase 4) -->
+How Renegades fight and how often you meet them is on the page [Dungeons & Difficulty](../world/dungeons-and-difficulty.md#renegades).
 
 ## Dungeons
 
@@ -159,7 +162,7 @@ Inside a dungeon with a tier from 1 to 6, there are two extras:
 - Big chests with a lot of loot only keep a limited number of items, so you find a bit less than the table says.
 - Boss arenas do not count as dungeons. They have their own chests.
 
-<!-- link: ../world/dungeons-and-difficulty.md (Phase 4) -->
+Which structure has which tier is in the list [All dungeons by tier](../world/dungeons-and-difficulty.md#all-dungeons-by-tier).
 
 ## Bosses
 
@@ -183,7 +186,7 @@ Bosses are the best source for nearly everything on this page. The rule is simpl
 
 **Minibosses** have half the chance for a Unique. They never drop set pieces, and their chance for a crystal is the one of an [Invader](#the-rare-rolls), 0.25 to 0.625 %.
 
-<!-- link: ../world/bosses.md (Phase 4), which boss has which tier -->
+Which boss has which tier is on the page [Bosses](../world/bosses.md#all-bosses).
 
 ## Uniques
 
@@ -206,7 +209,7 @@ Uniques have a name, a red rarity and something no other item has. There are **1
 | Boss Hunt, finishing a tier with the choice **Gamble** | 2 % on tier 1 up to 40 % on tier 6 | The same roll |
 | Boss Hunt, the last quest **Boss Hunter** | One Unique with Power Level 8 for sure, half of the time jewelry | Half of the time a weapon |
 | **End City** treasure | About one chest in ten | About one chest in four |
-| **End Castles** | Best in the lighthouse, about one chest in ten. Less in the vaults | Rare |
+| **End Castles** | About one chest in ten, no matter if it is a vault, the lighthouse or a smaller chest | In the vaults about one chest in fifteen, otherwise rare |
 | Vaults in **Trial Chambers**, ominous vaults are better | Rare | No |
 | Ominous vaults in **shrines** | Rare | Very rare |
 | Treasure rooms of the **Shiraz Palace** and the **Aviary** | Rare | Rare |
@@ -346,7 +349,7 @@ So the Overworld gives you a Unique from a chest only with luck. Bosses are the 
 
 ## Mythicals
 
-Mythical is the second best rarity. These items have it:
+Mythical is the second best rarity. An item keeps it when it gets affixes, so a set piece with Common affixes still shows six stars. These items have it:
 
 | Item | How you get it |
 |---|---|
