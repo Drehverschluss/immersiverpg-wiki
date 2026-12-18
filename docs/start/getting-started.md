@@ -31,9 +31,9 @@ There is no wrong class, so pick the one that sounds like fun. If you would rath
 
 ![The button of the quest book, second row, second icon](../assets/images/start/quest-button.png){ width="280" height="208" loading=lazy }
 
-All chapters and a recommended order are on the page [Quest Chapters](quest-chapters.md).
+All classes with their weapons, spells and armor are on the page [Classes & Skills](../character/classes-and-skills.md). All chapters and a recommended order are on the page [Quest Chapters](quest-chapters.md).
 
-<!-- link: ../character/classes-and-skills.md (Phase 2), ../world/minecolonies.md (Phase 4) -->
+<!-- link: ../world/minecolonies.md (Phase 4) -->
 
 ## Your screen
 
@@ -164,7 +164,7 @@ Leave them alone at the start. Later, they are a good source of loot.
 
 **XP without fighting.** Quest rewards, mining ores, smelting, fishing and trading with villagers all give XP. You need it for enchanting, for example.
 
-<!-- link: ../character/classes-and-skills.md (Phase 2) -->
+How the skill tree, critical hits and the dodge roll work in detail is on the page [Classes & Skills](../character/classes-and-skills.md#the-skill-tree).
 
 ## Flasks
 
@@ -181,9 +181,7 @@ You craft your first one without any special station:
 
 Right-click with the flask in your hand to put it into a free slot. Only flasks in a slot get refilled. Better flasks are not crafted, you find them at bosses, special enemies and in chests.
 
-The chapter **Flaskborne** shows you the rest, and the [wiki of the mod](https://github.com/Drehverschluss/Flaskborne/wiki) has all the details.
-
-<!-- link: ../character/mana-and-flasks.md (Phase 2) -->
+The chapter **Flaskborne** shows you the rest, and the [wiki of the mod](https://github.com/Drehverschluss/Flaskborne/wiki) has all the details. How mana works and where you find better flasks is on the page [Mana & Flasks](../character/mana-and-flasks.md).
 
 ## When you die
 
@@ -197,7 +195,7 @@ Dying costs you something, but it does not throw you back to zero.
 
 Go back to your grave to get your things. There is no key and no teleport to it, and other players can open it too. Your last death is marked on the map.
 
-<!-- link: ../character/death-and-graves.md (Phase 2) -->
+For 2 minutes after your respawn, nothing can hurt you. What ends this early, and how you can avoid death altogether, is on the page [Death & Graves](../character/death-and-graves.md).
 
 ## More questions new players ask
 
