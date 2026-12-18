@@ -54,6 +54,11 @@
   --md-accent-fg-color--transparent: #5edcfe1a;
   --md-typeset-a-color: var(--wiki-gold);
 
+  /* Keys, the default is hardly visible on the dark background */
+  --md-typeset-kbd-color: #2b2640;
+  --md-typeset-kbd-accent-color: #3a3456;
+  --md-typeset-kbd-border-color: #4b4468;
+
   /* Search dialog, RGB channels of the colors above */
   --color-background: 21 19 31;
   --color-background-subtle: 29 26 43;
