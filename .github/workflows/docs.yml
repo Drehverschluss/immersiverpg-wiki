@@ -21,6 +21,8 @@ jobs:
           python-version: "3.14"
       # Same pinned Zensical version as in the local preview
       - run: pip install -r requirements.txt
+      # Changelog pages, navigation and version from changelogs/, without next.md
+      - run: python tools/changelog_pages.py --release
       - run: zensical build --clean
       - uses: actions/upload-pages-artifact@v5
         with:

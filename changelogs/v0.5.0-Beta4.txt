@@ -1,0 +1,87 @@
+ImmersiveRPG&MineColonies
+v0.5.0-Beta4
+
+Added Mods:
+--------------
+[Server&Client]
+MezzConfig - 0.5.8
+
+Updated Mods:
+--------------
+[Server&Client]
+RarityCore - 1211.14.6 -> 1211.14.7
+ColorTooltips - 1211.3.4 -> 1211.3.5
+Immersive Aircraft - 1.4.6 -> 1.5.0
+JustEnoughItems - 19.54.0.429 -> 19.56.0.439
+Waystones - 21.1.44 -> 21.1.45
+Pathfinding Edition for MineColonies - 1.0.5-ALPHA-13.1 -> 13.2
+Spell Engine - 1.10.5 -> 1.10.6
+Cultural Delights - 0.18.0 -> 1.18.1
+Cook's Collection - 0.5.7 -> 0.5.8
+
+[Client Only]
+ImmediatelyFast - 1.6.13 -> 1.6.14
+
+Resource Packs:
+--------------
+[Added]
+Attribute Icons+Description Collection - 1.0.0
+
+Icons - v.1.13.4
+Icons - Armor & Food Remover - v.1.1
+
+[Update]
+Modded Omelet - Modern Spawn Eggs - [162] -> [170]
+
+Removed Mods:
+--------------
+
+ConfigChanges:
+--------------
+Apothic Attributes
+[apotheosis/apothic_attributes.cfg]
+    S:"Hidden Attributes"
+		artifacts:*
+		cataclysm:*
+		dynamic_difficulty:*
+		betterend:generic.blindness_resistance
+		more_rpg_classes:tenacity
+		caelus:fall_flying
+		icarus:max_stamina
+		
+Supplementaries
+[tools.quiver]
+	enabled = false
+	
+LogBegone
+[logbegone.json]
+	"Missing sound for event: minecolonies:citizen."
+	"[LambDynLights] Failed to load item light source"
+	"Missing trade item listings for net.redstonegames.chefsdelight.villager.ModEvents"
+	"Unable to locate destination for auto GLM"
+	"Unable to load model: 'incendium:item"
+	"deserializing config [loot_information_config]"
+	
+Apotheosis
+[apotheosis.cfg]
+S:"Generation Dimension Whitelist" <
+        overworld
+		the_nether
+		the_end
+     >
+KubeJS Scripts
+--------------
+
+Data Packs
+--------------
+
+FTB Quests:
+--------------
+Fixed: World Tier could get permanently stuck at its current value with no way to raise it. It's now advanced by completing the matching quest in the Rarity & Progression line and claiming its Command Reward.
+
+Known Issues:
+--------------
+"HealthBars Picked Entity" methode doesn't work correctly when Shoulder Surfing.
+
+Structurize throws sometimes a error when previewing buildings, but still seems to be working.
+(Not crashing just the error)

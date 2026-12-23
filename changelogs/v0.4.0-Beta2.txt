@@ -1,0 +1,145 @@
+ImmersiveRPG&MineColonies
+v0.4.0-Beta2
+
+Added Mods:
+--------------
+[Server]
+Particle Rain - v4-beta.11
+
+[Server&Client]
+Armor Model API -> 1.0.0
+Better Days - 3.3.6.3
+Bits and Bobs for Minecolonies - 1.0.6
+FTB Filter System - 21.1.4
+
+Updated Mods:
+--------------
+[Server&Client]
+Forgified Fabric API - 0.116.15+2.3.4 -> 2.3.5
+FTB Teams - 2101.1.10 -> 2101.1.11
+MoonlightLIB - 3.4.1 -> 3.5.2
+Amendments - 2.1.7 -> 2.1.9
+Supplementaries - 3.9.1 -> 3.9.5
+Guard Villagers - 2.4.10 -> 2.4.11
+FTB Quests - 2101.1.33 -> 2101.1.34
+JustEnoughItems - 19.44.0.403 -> 19.50.0.414
+Modern Companions - 4.45 -> 4.60
+Create: Integrated Farming - 1.3.2 -> 1.3.3b
+Tax Free Levels - 1.4.23 -> 1.4.25
+Chunk Sending - 3.7 -> 3.9
+Cupboard - 4.0 -> 4.1
+Streams Reflowing  - 2.12.8 -> 2.13.1
+Moog's Structure Lib - 3.0.3 -> 3.1.2
+JourneyMap - 6.0.5 -> 6.0.7
+Titanium - 4.0.45 -> 4.0.50
+Create Waystones Recipes - 3.0.1 -> 3.0.1.b
+MTR - Moog's Temples Reimagined - 1.1.3 -> 2.0.0
+Farmer's Delight - 1.3.3 -> 1.3.4
+ModernFix - 5.27.20 -> 5.27.23
+Simply Swords - 1.63.0 -> 1.70.2
+
+Advanced Loot Info (ALI) - 2.0.1 -> 2.1.0
+Advanced Core Info (ACI) - 1.0.0 -> 1.1.0
+Advanced Worldgen Info (AWI) - 1.0.0 -> 1.1.0
+
+
+Ranged Weapon API - 2.3.4 -> 3.0.0
+Gazebos (RPG Series) - 2.1.0 -> 2.2.0
+Spell Engine - 1.9.16 -> 1.10.4
+Armory (RPG Series) - 1.4.4 -> 1.5.1
+Jewelry (RPG Series) - 2.3.3 -> 2.4.0
+Relics (RPG Series) - 1.3.0 -> 1.4.0
+Arsenal (RPG Series) - 1.4.3 -> 1.5.0
+Skill Tree (RPG Series) - 1.3.0 -> 1.6.0
+Village Taverns (RPG Series) - 1.2.0 -> 1.3.0
+
+Paladin & Priest (RPG Series) - 3.0.5 -> 3.1.1
+Wizards (RPG Series) - 3.0.4 -> 3.1.1
+Rogues & Warriors (RPG Series) - 3.0.4 -> 3.1.1
+Archers (RPG Series) - 3.0.3 -> 3.1.1
+
+More RPG Library - 2.6.5 -> 2.7.1
+More Relics (More RPG Content) - 1.2.1 -> 1.3.0
+Additional Jewelry (RPG Series Plus) - 2.2.2 -> 2.3.0
+
+Forcemaster (RPG Series Plus) - 3.0.0 -> 3.1.0
+Witcher (RPG Series Plus) - 3.0.0 -> 3.1.0
+Elemental Wizard (RPG Series Plus) - 3.0.2 -> 3.1.0
+Berserker (RPG Series Plus) - 3.0.0 -> 3.1.0
+Archers Expansion (RPG Series Plus) - 2.0.0 -> 2.1.0
+Bard (RPG Series Plus) - 1.0.5 -> 1.1.0
+
+LNE Rogues & Warriors Add-On - 1.1.2 -> 1.2.0
+LNE Archers Add-One - 1.1.3 -> 1.2.0
+LNE Paladins & Priests Add-On 1.1.2 -> 1.2.0
+LNE Wizards Add-On - 1.1.4 -> 1.2.0
+
+
+[Client]
+Particle Rain - v4-beta.10 -> v4-beta.11
+Shoulder Surfing Reloaded - 5.0.10 -> 5.0.11
+ImmediatelyFast - 1.6.12 -> 1.6.13
+Sodium - 0.8.13-beta.2 -> 0.8.13
+
+Resource Packs:
+--------------
+
+Removed Mods:
+--------------
+More RPG Classes - Skill Tree - 1.1.2
+	- Disabled. Last mod that needs to get updated
+Witcher (RPG Series Plus) - 3.0.0 -> 3.1.0
+	-Doesnt really fit!
+Simply Swords: Cataclysm - 1.0.2
+	- Disabled. Not Compatible with the newest version from SimplySwords.
+	
+ConfigChanges:
+--------------
+Better Days
+[betterdays-common.toml]
+	-daySpeed = 1.0 -> 0.2
+Quark
+[quark-common.toml]
+	-"Enable Clock Nerf" = true -> false
+		-Because of Better Days!
+Accessorify
+[config.toml]
+	-offsetY = 0 -> 100
+	
+MoogsTemplesReimagined
+[moogs_structures.json]
+	-"replace_desert_temple": false -> true
+    -"replace_jungle_temple": false -> true
+    -"replace_ocean_monument": false -> true
+    -"replace_stronghold": false -> true
+
+KubeJS Scripts
+--------------
+
+Data Packs
+--------------
+
+FTB Quests:
+--------------
+Made some minor adjustments and added some Logos to MoreRPG Classes and some other chapters.
+
+Added: ArcherExpension - Deadeye/Tundra/War Archer
+
+Added: Functional Storage chapter (new "Storage" chapter group) - covers Drawer Tiers, Framed Drawers, Fluid Drawers, Compacting Drawers, Special Drawers, the Storage Network (Controller/Connector/Linking Tool) and all Drawer Upgrades.
+
+Added: 31 missing Sophisticated Storage upgrade items (Storage Tier-Jump Upgrades + Stack Upgrade Conversion items) that let you skip straight from one tier to a higher one instead of crafting every step in between.
+
+Added: 10 missing Sophisticated Backpacks Stack Upgrade Conversion items (same shortcut concept as above, for backpacks).
+
+Added: Iron Chest & Pocket Storage chapter (Storage chapter group) - covers all Iron Chest tiers, their Trapped variants and in-place Upgrade items, plus all 4 Pocket Storage Unit tiers.
+
+Added: Create chapter (106 quests) - a shared Fundamentals branch (Andesite Alloy, Andesite Casing, Shaft, Cogwheel, Large Cogwheel) unlocks Rotational Power, Contraptions, Machines, Fluid Logistics, Item Logistics and Trains all at once. Covers the base Create mod from your first Wrench up through building your own trains.
+
+Known Issues:
+--------------
+"HealthBars Picked Entity" methode doesn't work correctly when Shoulder Surfing.
+
+Structurize throws sometimes a error when previewing buildings, but still seems to be working.
+(Not crashing just the error)
+
+JEI's recipe tooltips for Apotheosis' Infusion Enchanting category (the Eterna/Arcana/Quanta requirement bars) flash briefly on hover and then vanish completely while still hovering the same spot. Only affects the JEI recipe view — the actual Enchanting Table works fine. Root cause not found despite extensive testing; reported upstream: https://github.com/Shadows-of-Fire/Apothic-Enchanting/issues/106

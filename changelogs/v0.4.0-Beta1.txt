@@ -1,0 +1,81 @@
+ImmersiveRPG&MineColonies
+v0.4.0-Beta1
+
+Added Mods:
+--------------
+[Server&Client]
+Additional Jewelry (RPG Series Plus) - 2.2.2
+Advanced Core Info (ACI) - 1.0.0
+Advanced Loot Info (ALI) - 2.0.1
+Advanced Worldgen Info (AWI) - 1.0.0
+Teleport Animation - 1.0.3
+Better Adanced Tooltips - 2101.1.0-build.5
+
+Updated Mods:
+--------------
+[Server&Client]
+Relics - 0.10.7.8 -> 0.12.8
+Reliquified Artifacts - 0.9.7 -> 1.0.8
+Sophisticated Core - 1.4.89.2291 -> 1.4.90.2299
+Structurify - Structural Control - 2.0.33 -> 2.0.34
+L_Ender's Cataclysm - 3.32 -> 3.33
+Fragmentum - 2.4.3 -> 2.4.4
+Advanced Loot Info (ALI) - 1.12.0 -> 2.0.1
+Create: Copycats+ - 3.0.7 -> 3.0.8
+KubeJS - 2101.7.2-build.368 -> 374
+
+[Client Only]
+Silent Gear JEI - 1.2.2 -> 1.2.3
+Simply Tooltips - 0.1.3 -> 0.1.5
+
+Resource Packs:
+--------------
+
+Removed Mods:
+--------------
+Reliquified L_Ender's Cataclysm - 0.1.1
+-Not Combatible yet with newer Relics version!
+
+ConfigChanges:
+--------------
+JustEnoughResouces
+[jeresources-common.toml]
+hiddenTabs = ["mob", "dungeon", "plant", "villager", "worldgen"]
+
+KubeJS Scripts
+--------------
+rpg_series_rarity.js
+-Automatically assigns a matching RarityCore rarity tier (Common to Unique) to
+ every item in the "rpg_series:loot_tier" tags (Jewelry/Relics/Arsenal/Armory),
+ based on its tier.
+
+Data Packs
+--------------
+
+FTB Quests:
+--------------
+Added: RPG Overview chapter
+Added: Warrior class chapter
+Added: Archer class chapter 
+Added: Rogue class chapter
+Added: Paladin class chapter
+Added: Priest class chapter
+Added: Wizard chapters (Arcane/Fire/Frost)
+Added: Miscellaneous chapter
+Added: Jewelry chapter
+Added: Toms Simple Storage chapter
+Added: Cooking for Blockheads chapter
+Added: MineColonies chapter
+Added: Sophisticated Backpacks chapter
+Added: Sophisticated Storage chapter
+Added: Berserker class chapter (RPG Series Plus)
+Added: Forcemaster class chapter (RPG Series Plus)
+Added: Bard class chapter (RPG Series Plus)
+Added: Elemental Wizards chapters (Terra/Aqua/Wind, RPG Series Plus) 
+
+Known Issues:
+--------------
+"HealthBars Picked Entity" methode doesn't work correctly when Shoulder Surfing.
+
+Structurize throws sometimes a error when previewing buildings, but still seems to be working.
+(Not crashing just the error)

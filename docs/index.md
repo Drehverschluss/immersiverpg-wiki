@@ -13,8 +13,7 @@ hide:
 [:simple-curseforge: Download on CurseForge](https://www.curseforge.com/minecraft/modpacks/immersiverpg-minecolonies){ .md-button .md-button--primary }
 [:fontawesome-brands-discord: Join the Discord](https://discord.gg/Gv7RK8czWy){ .md-button }
 
-<!-- pack version: the only place for it on this page, change it with every release -->
-This wiki describes version **v0.11.0-Beta**.
+This wiki describes version <!-- pack version: start -->**v0.11.0-Beta**<!-- pack version: end -->.
 { .wiki-version }
 
 ## New here?

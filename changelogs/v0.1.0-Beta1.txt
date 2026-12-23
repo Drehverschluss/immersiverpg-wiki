@@ -1,0 +1,17 @@
+ImmersiveRPG&MineColonies
+v0.1.0-Beta1
+
+I re-added each mod one by one to ensure everything works properly. Most of them are running fine, but a few were broken due to major changes in some core mods. 
+Because of this, I replaced SodiumDynamicLights with LambDynamicLights.I also made sure to include most of the tweaks from my previous updates.
+
+Another noticeable change is the item tooltips. I switched to RarityCore since I think it fits much better with Apotheosis. 
+I might tweak this a bit more in the future, but for now, I'm really happy with how it turned out!
+
+Known Issues:
+--------------
+"HealthBars Picked Entity" methode doesn't work correctly when Shoulder Surfing.
+
+Structurize throws sometimes a error when previewing buildings, but still seems to be working.
+(Not crashing just the error)
+
+################################################################################

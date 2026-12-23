@@ -1,0 +1,30 @@
+ImmersiveRPG&MineColonies
+v0.1.0-Beta2
+
+Added Mods:
+--------------
+
+Updated Mods:
+--------------
+Modern Companions - 3.24 - 3.45
+JustEnoughItems - 19.43.0.390 -> 19.43.0.391
+Accessorify - 2.3.6 -> 2.4.0-beta.5
+Rhino - 2101.2.7-build.85 -> 2101.2.8-build.91
+
+Updated Texture Packs:
+--------------
+
+Removed Mods:
+--------------
+
+ConfigChanges:
+--------------
+
+Known Issues:
+--------------
+"HealthBars Picked Entity" methode doesn't work correctly when Shoulder Surfing.
+
+Structurize throws sometimes a error when previewing buildings, but still seems to be working.
+(Not crashing just the error)
+
+################################################################################

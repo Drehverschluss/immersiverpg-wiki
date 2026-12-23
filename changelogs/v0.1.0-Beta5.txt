@@ -1,0 +1,59 @@
+ImmersiveRPG&MineColonies
+v0.1.0-Beta5
+
+Added Mods:
+--------------
+[Server&Client]
+Structure Layout Optimizer - 1.0.12
+Immersive Optimization - 0.2.0
+
+Modern Enchantments Limiter - 0.0.1
+	-Thats a mod i made!
+
+[Client only]
+
+Updated Mods:
+--------------
+[Server&Client]
+BetterNether - 21.0.22 -> 21.0.25
+Modern Companions - 3.45 -> 3.62
+
+FTB Library - 2101.1.34 -> 2101.1.35
+MoonlightLIB - 3.3.0 -> 3.3.2
+Lootr - 1.11.37.122 -> 1.11.38.123
+More RPG Library - 2.6.2 -> 2.6.3
+Supplementaries - 3.8.5 -> 3.8.8
+RarityCore - 1211.14.0 -> 1211.14.1
+
+Updated Texture Packs:
+--------------
+
+Removed Mods:
+--------------
+Create Recycling Everything (Continued)
+Towers of the Wild Modded - Extra Towers
+Enchant Limiter (RPG Tweaks)
+	-Replaced with my own modern version!
+
+ConfigChanges:
+--------------
+[Server&Client]
+Moder Enchantments Limiter - Server Config
+tagOverrides = [
+	"#simplyswords:uniques;3-6",
+	"apotheosis:rarity=apotheosis:common;1-2",
+	"apotheosis:rarity=apotheosis:uncommon;1-3",
+	"apotheosis:rarity=apotheosis:rare;1-4",
+	"apotheosis:rarity=apotheosis:epic;2-5"
+	]
+KubeJS Scripts
+--------------
+[Server&Client]
+I made a script that fixed the undead tag
+
+Known Issues:
+--------------
+"HealthBars Picked Entity" methode doesn't work correctly when Shoulder Surfing.
+
+Structurize throws sometimes a error when previewing buildings, but still seems to be working.
+(Not crashing just the error)

@@ -6,12 +6,15 @@ This is the source of the wiki for my modpack [ImmersiveRPG & MineColonies](http
 
 The site is built with [Zensical](https://zensical.org/). Every push to `main` builds and publishes it with GitHub Actions.
 
+The changelogs of the pack are in the folder `changelogs/`. The script `tools/changelog_pages.py` builds their pages in the wiki from them, so these pages are not in the repository. `changelogs/next.md` is the coming version. It only shows up in the local preview.
+
 ## Build it locally
 
 You need Python 3.11 or newer.
 
 ```
 pip install -r requirements.txt
+python tools/changelog_pages.py
 zensical serve
 ```
 

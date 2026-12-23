@@ -56,6 +56,7 @@ nav = [
     { "Known Issues" = "help/known-issues.md" },
     { "Changelogs" = [
       { "Changelogs" = "help/changelogs/index.md" },
+      # changelogs: start (written by tools/changelog_pages.py)
       { "v0.11.0" = "help/changelogs/v0-11-0.md" },
       { "v0.10.0" = "help/changelogs/v0-10-0.md" },
       { "v0.9.0" = "help/changelogs/v0-9-0.md" },
@@ -67,6 +68,7 @@ nav = [
       { "v0.3.0" = "help/changelogs/v0-3-0.md" },
       { "v0.2.0" = "help/changelogs/v0-2-0.md" },
       { "v0.1.0" = "help/changelogs/v0-1-0.md" },
+      # changelogs: end
     ] },
     { "About & Credits" = "help/about.md" },
     { "Mod List" = "help/mod-list.md" },

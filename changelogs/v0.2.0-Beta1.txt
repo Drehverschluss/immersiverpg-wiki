@@ -1,0 +1,62 @@
+ImmersiveRPG&MineColonies
+v0.2.0-Beta1
+
+Added Mods:
+--------------
+[Server&Client]
+Quark - 4.1-482
+	-Zeta - 1.1-40
+Dynamic Trees - Quark - 2.6.1
+Farmers Cutting: Quark - 1.0
+
+[Client only]
+Entity Player Compat - 2.2.0
+EMF Compat: Quark - 1.1.0
+
+Updated Mods:
+--------------
+[Server&Client]
+JourneyMap - 6.0.2 -> 6.0.3
+Sophisticated Core - 1.4.80.2194 -> 1.4.82.2230
+Sophisticated Backpacks - 3.25.73.2027 -> 3.25.74.2048
+Sophisticated Storage - 1.5.83.2017 -> 1.5.85.2060
+Create: Food - 2.6.0 -> 2.7.0
+
+CreativeCore - 2.13.41 -> 2.13.42
+Bard (RPG Series Plus) - 1.0.3.1 -> 1.0.4
+WorldWeaver: New Dawn - 21.0.24 -> 21.0.25
+BCLib: New Dawn - 21.0.24 -> 21.0.25
+BetterEnd - 21.0.31 -> 21.0.32
+
+[Client only]
+Sodium - 0.8.13-beta.1 -> 0.8.13-beta.2
+Jade - 15.10.5 -> 15.10.6
+
+Resource Packs:
+--------------
+## Added ##
+Fresh Animations: Player Extension - 1.1
+Eating Animations x Quark
+Quark x Fresh Animations
+
+## Removed ##
+Fresh Moves
+
+Removed Mods:
+--------------
+MazonsQuarks
+
+ConfigChanges:
+--------------
+Quark
+-Client -> Improved Tooltips -> false
+
+KubeJS Scripts
+--------------
+
+Known Issues:
+--------------
+"HealthBars Picked Entity" methode doesn't work correctly when Shoulder Surfing.
+
+Structurize throws sometimes a error when previewing buildings, but still seems to be working.
+(Not crashing just the error)
