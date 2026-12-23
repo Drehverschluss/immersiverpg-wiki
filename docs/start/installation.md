@@ -74,9 +74,9 @@ If you want to keep it, a lighter [profile](../interface/graphics-and-performanc
 
 ## Distant Horizons
 
-**Distant Horizons** shows the world far beyond your normal render distance. In this pack, it only uses areas that already exist. That keeps the game smooth, and it means your view fills up while you explore. A new world looks empty in the distance at first.
+**Distant Horizons** shows the world far beyond your normal render distance. In a new world, stand still for three to five minutes, and it builds a rough surface around you. Details like trees and villages only come from areas that already exist. That keeps the game smooth, and it means your view fills up while you explore.
 
-If you want a wide view from the start, you can generate an area in advance with **Chunky**, which is included. This is optional.
+If you want a wide view with all details from the start, you can generate an area in advance with **Chunky**, which is included. This is optional.
 
 ??? note "Generate an area in advance in singleplayer"
     The commands need cheats. If your world does not have them, press <kbd>Esc</kbd>, choose **Open to LAN** and allow cheats there.

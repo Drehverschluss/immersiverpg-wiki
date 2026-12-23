@@ -514,7 +514,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Disable MineColonies Abandoned Structures | 1.0.2 |  |
     | JadeColonies | 1.6.1 |  |
     | Safepaths (MineColonies) | 3.0.0 |  |
-    | Bits and Bobs for MineColonies | 0.1.1 |  |
+    | Bits and Bobs for MineColonies | 1.0.7 |  |
     | MineColonies Pillager Patrol Fix | 1.0.0 |  |
 
 ## Client only

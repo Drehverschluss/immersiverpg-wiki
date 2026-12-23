@@ -74,14 +74,16 @@ Normal Minecraft ends where your render distance ends. **Distant Horizons** show
 
 ![Forests, snowy hills and a frozen sea all the way to the horizon](../assets/images/interface/horizons.jpg){ width="1400" height="742" loading=lazy }
 
-In this pack, the far view only uses land that **already exists**. Nothing is generated just for the view. That keeps the game smooth, but it also means:
+In this pack, the far view is built in two steps:
 
-- A new world looks empty in the distance. The view grows while you explore.
-- If you want to see far from the start, generate an area in advance with Chunky. How that works is under [Distant Horizons](../start/installation.md#distant-horizons) on the installation page.
+- **The rough surface** comes on its own. In a new world, stand still for three to five minutes, and the land around you shows up in the distance, still without trees and buildings.
+- **The details**, such as trees, villages and castles, only come from land that **already exists**. No new land is generated just for the view. That keeps the game smooth, and the view fills up while you explore.
+
+If you want to see everything from the start, generate an area in advance with Chunky. How that works is under [Distant Horizons](../start/installation.md#distant-horizons) on the installation page.
 
 ### Messages you can ignore
 
-- **"DH is generating chunks"** above your hotbar does not mean that new land is generated. Distant Horizons looks through the area around you and loads what is already there. The message goes away when it is done. To hide it, set **Show Generation Progress** to **Disabled**.
+- **"DH is generating chunks"** above your hotbar does not mean that new land is generated in your world. Distant Horizons builds the rough surface around you and loads the land that is already there. The message goes away when it is done. To hide it, set **Show Generation Progress** to **Disabled**.
 - **"Chunky detected"** in the chat only tells you that both mods are installed. If you ever see holes in the far view after using Chunky, go there once, and they fill up.
 
 ### Change the far view

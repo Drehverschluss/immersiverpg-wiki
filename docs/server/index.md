@@ -128,7 +128,7 @@ Give the server more than 8 GB if many players are online, or if you generate a 
 
 ## Distant Horizons
 
-The server sends your players the [far view](../interface/graphics-and-performance.md#the-far-view). Like in singleplayer, it only uses land that **already exists** and never generates new land for it. The more your world is explored, the further everyone can see.
+The server sends your players the [far view](../interface/graphics-and-performance.md#the-far-view). Like in singleplayer, the details, such as trees and villages, only come from land that **already exists**, and the server never generates new land for them. The more your world is explored, the more everyone can see.
 
 You can change how fast the server sends it. Open `config/DistantHorizons.toml` and look for the section `[server]`:
 
@@ -295,6 +295,6 @@ You find the answers to these questions in the FAQ, under [For server owners](..
 | **Players outside of your home cannot connect** | Open the port 25565 in your router, or use the port you set in `server.properties` |
 | **The skill trees look wrong** | [Fix the order](#skill-trees-in-an-older-world) of the data packs |
 | **The server does not react after `Done`** | Give it a minute, it is still calculating the loot lists. This happens after every start. |
-| **The far view is empty** | It only shows land that exists. [Generate an area](#generate-the-world-in-advance) or explore. |
+| **The far view is empty or has no trees and buildings** | Give it a few minutes. The details only come from land that exists. [Generate an area](#generate-the-world-in-advance) or explore. |
 
 Still stuck? Open a post in the bug reports forum on [Discord](https://discord.gg/Gv7RK8czWy). Attach `latest.log` from the `logs` folder of the server. If it crashed, also attach the newest file from `crash-reports`.
