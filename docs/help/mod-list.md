@@ -4,7 +4,7 @@ description: "All mods, resource packs and shaders of the pack with their versio
 
 # Mod List
 
-All mods of the pack in version **v0.10.0-Beta**, sorted by topic. These are 350 mods for client and server, 74 mods that only the client needs, and 27 resource packs and shaders.
+All mods of the pack in version **v0.10.1-Beta**, sorted by topic. These are 350 mods for client and server, 75 mods that only the client needs, and 27 resource packs and shaders.
 
 The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -29,8 +29,8 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Bookshelf | 21.1.81 |  |
     | Prickle | 21.1.11 |  |
     | Puzzles Lib | 21.1.66 |  |
-    | Collective | 9.2 |  |
-    | Cupboard | 4.2 |  |
+    | Collective | 9.7 |  |
+    | Cupboard | 4.4 |  |
     | Moonlight Lib | 3.9.6 |  |
     | CreativeCore | 2.13.59 |  |
     | Kotlin for Forge | 5.13.0 |  |
@@ -67,7 +67,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     |---|---|---|
     | Lithium | 0.15.4 |  |
     | FerriteCore | 7.0.3 |  |
-    | ModernFix | 5.28.0 |  |
+    | ModernFix | 5.29.0 |  |
     | Concurrent Chunk Management Engine (C2ME) | 0.4.0-alpha.0.124 |  |
     | Chunk Sending | 4.1 |  |
     | Fast Async World Save | 2.7 |  |
@@ -77,7 +77,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Let Me Despawn | 1.26.11.1 |  |
     | Fast Noise | 1.0.13 |  |
     | Immersive Optimization | 0.2.0 |  |
-    | Structure Layout Optimizer | 1.0.13 |  |
+    | Structure Layout Optimizer | 1.0.14 |  |
     | Clumps | 19.0.0.1 |  |
     | Fast Leaf Decay | 35 |  |
     | Get it Together, Drops | 1.4 |  |
@@ -108,7 +108,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Dungeon Difficulty | 3.9.2 |  |
     | Dungeon Difficulty Additions | 2.5.2 |  |
     | Perilscope | 0.1.0 | **my mod** |
-    | Starter Kit | 9.2 |  |
+    | Starter Kit | 9.3 |  |
 
     **Exploration & Travel**
 
@@ -142,14 +142,14 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
 
     | Name | Version | |
     |---|---|---|
-    | Sophisticated Core | 1.5.49.2524 |  |
+    | Sophisticated Core | 1.5.52.2544 |  |
     | ↳ Sophisticated Backpacks | 3.26.27.2292 |  |
-    | ↳ Sophisticated Storage | 1.6.28.2278 |  |
+    | ↳ Sophisticated Storage | 1.6.31.2284 |  |
     | Functional Storage | 1.5.8 |  |
     | Tom's Simple Storage | 2.4.2 |  |
     | Iron Chests | 16.0.7 |  |
     | Pocket Storage | 1.2.5 |  |
-    | Lootr | 1.11.38.127 |  |
+    | Lootr | 1.11.38.128 |  |
     | TrashSlot | 21.1.11 |  |
     | Inventory Sorter | 24.0.24 |  |
 
@@ -161,7 +161,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | ↳ Chef's Delight - Farmer's Delight Villagers . | 1.0.6 |  |
     | ↳ Ocean's Delight | 1.0.4 |  |
     | ↳ Farmers Cutting: Quark | 1.0 |  |
-    | Cultural Delights | 0.19.8 |  |
+    | Cultural Delights | 0.19.9 |  |
     | Cooking for Blockheads | 21.1.26 |  |
     | Farming for Blockheads | 21.1.14 |  |
     | Botany Pots | 21.1.44 |  |
@@ -179,19 +179,19 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Name | Version | |
     |---|---|---|
     | Quark | 4.1-490 |  |
-    | Supplementaries | 4.1.7 |  |
+    | Supplementaries | 4.1.8 |  |
     | ↳ Apothic Supplementaries - Enchanting | 0.1.0 |  |
-    | Amendments | 2.3.6 |  |
+    | Amendments | 2.3.7 |  |
     | ↳ Apothic Amendments - Enchanting | 0.1.4 |  |
-    | Almost Unified | 1.4.2 |  |
+    | Almost Unified | 1.5.0 |  |
     | Polymorph | 1.2.0 |  |
     | AttributeFix | 21.1.3 |  |
     | Baubley Heart Canisters | 1.6.0 |  |
     | Better Days | 3.3.6.3 |  |
     | Easy Villagers | 1.1.49 |  |
     | Goblin Traders | 1.11.2 |  |
-    | Untitled Duck Mod | 1.7.1 |  |
-    | Friends & Foes | 5.0.8 |  |
+    | Untitled Duck Mod | 2.0.0 |  |
+    | Friends & Foes | 5.0.9 |  |
     | ↳ Friends & Foes - Beekeeper Hut | 3.0.5 |  |
     | Variants & Ventures | 1.0.31 |  |
     | Cut Through | 21.1.0 |  |
@@ -199,7 +199,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Tax Free Levels | 1.4.27 |  |
     | Disable Enderman Picking Up Blocks | – |  |
     | Structure Essentials | 5.2 |  |
-    | Teleport Animation | 1.4.3 |  |
+    | Teleport Animation | 1.4.6 |  |
     | Explosive Enhancement: Reforged | 1.2.0 |  |
     | Subtle Effects | 1.15.3 |  |
     | Nyf's Spiders | 3.0.2 |  |
@@ -229,7 +229,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
 
     | Name | Version | |
     |---|---|---|
-    | Apotheosis | 8.9.0 |  |
+    | Apotheosis | 8.9.1 |  |
     | ↳ Apothic Attributes | 2.11.0 |  |
     | ↳ Apothic Enchanting | 1.6.4 |  |
     | ↳ Apothic Spawners | 1.4.0 |  |
@@ -237,7 +237,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | ↳ Apothic Category Compat | 2.1.0 |  |
     | ↳ Apothic Accessories Fix | 0.1.0 | **my mod** |
     | Modern Enchantments Limiter | 0.0.4 | **my mod** |
-    | RarityCore | 1211.14.9 |  |
+    | RarityCore | 1211.14.10 |  |
     | Accessories | 1.1.0-beta.54 |  |
     | ↳ Accessories Compatibility Layer | 0.1.13 |  |
     | &nbsp;&nbsp;&nbsp;↳ Curios API | 9.6.1 |  |
@@ -337,19 +337,19 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     |---|---|---|
     | FTB Library | 2101.1.41 |  |
     | FTB Teams | 2101.1.12 |  |
-    | FTB Quests | 2101.1.41 |  |
+    | FTB Quests | 2101.1.42 |  |
     | ↳ Quests Kill Task Tweaks | 0.4.2 |  |
     | FTB Chunks | 2101.1.25 |  |
-    | FTB Ultimine | 2101.1.16 |  |
+    | FTB Ultimine | 2101.1.17 |  |
     | FTB XMod Compat | 21.1.15 |  |
     | FTB Filter System | 21.1.5 |  |
     | FTB Obsidian | 21.1.1 |  |
     | JustEnoughItems | 19.76.1.484 |  |
-    | ↳ MezzConfig | 0.7.4 |  |
+    | ↳ MezzConfig | 0.7.6 |  |
     | Jade | 15.11.0 |  |
     | ↳ Jade Addons | 6.1.2 |  |
     | JourneyMap | 6.0.11 |  |
-    | ↳ JourneyMap Extra InfoSlots | 0.0.3 | **my mod** |
+    | ↳ Journeyscope | 0.1.0 | **my mod** |
     | ↳ JourneyMap-Teams | 1.3.1 |  |
     | Advanced Core Info (ACI) | 1.7.0 |  |
     | Advanced Loot Info (ALI) | 3.0.0 |  |
@@ -376,7 +376,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | ↳ Create: New Age | 1.2.0 |  |
     | ↳ Create: Apotheosis Automation | 1.1.1 |  |
     | ↳ Create: Ultimate Factory | 2.2.4 |  |
-    | ↳ Create: Integrated Farming | 1.4.4 |  |
+    | ↳ Create: Integrated Farming | 1.4.5 |  |
     | &nbsp;&nbsp;&nbsp;↳ Create: Dragons Plus | 1.11.9 |  |
     | ↳ Create Waystones Recipes | 3.0.1.b |  |
     | ↳ Create: Copycats+ | 3.0.11 |  |
@@ -398,7 +398,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | ↳ CERBON's API | 1.3.0 |  |
     | Mowzie's Mobs | 1.8.2 |  |
     | ↳ Mowzie's Cataclysm | 1.2.2 |  |
-    | Remnant Bosses | 3.1.6 |  |
+    | Remnant Bosses | 3.2.0 |  |
     | ↳ JAUML Library | 3.0.0 |  |
     | Brutal Bosses - Custom Bosses | 8.7 |  |
     | Deeper and Darker | 1.4.1 |  |
@@ -424,14 +424,14 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Dynamic Trees | 1.7.2 |  |
     | ↳ Dynamic Trees Plus | 1.3.2 |  |
     | ↳ Dynamic Trees - Terralith | 1.3.0 |  |
-    | ↳ Dynamic Trees - BetterNether | 2.4.0h2 |  |
-    | ↳ Dynamic Trees - BetterEnd | 2.4.0h2 |  |
+    | ↳ Dynamic Trees - BetterNether | 2.5.0 |  |
+    | ↳ Dynamic Trees - BetterEnd | 2.5.0 |  |
     | ↳ Dynamic Trees - Quark | 2.6.1 |  |
     | Eternal Nether | 21.1.3 |  |
     | Basic Nether Ores | 10.1.0 |  |
     | Streams Reflowing | 2.17.5 |  |
     | Autumnity | 6.1.1 |  |
-    | Environmental | 5.1.1 |  |
+    | Environmental | 5.1.2 |  |
 
 ### Structures
 
@@ -455,16 +455,16 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | ↳ YUNG's Extras | 5.1.1 |  |
     | Cataclysm x YUNG's Better Nether Fortresses Compat | – |  |
     | Moog's Structure Lib | 4.1.1 |  |
-    | ↳ MVS | - Moog's Voyager Structures ............. 5.2.1 |  |
+    | ↳ MVS - Moog's Voyager Structures | 5.2.1 |  |
     | ↳ MVSI - Moog's Voyager Structures Integrated | 2.0.1 |  |
-    | ↳ MES | - Moog's End Structures ................. 2.2.1 |  |
-    | ↳ MNS | - Moog's Nether Structures .............. 3.2.1 |  |
-    | ↳ MSS | - Moog's Soaring Structures ............. 2.3.1 |  |
-    | ↳ MTR | - Moog's Temples Reimagined ............. 2.1.1 |  |
-    | ↳ MMV | - Moog's Missing Villages ............... 2.3.1 |  |
-    | ↳ MMR | - Moog's Mineshafts Reimagined .......... 1.2.1 |  |
-    | ↳ MOS | - Moog's Ocean Structures ............... 1.2.1 |  |
-    | ↳ MP | - Moog's Paths .......................... 1.2.1 |  |
+    | ↳ MES - Moog's End Structures | 2.2.1 |  |
+    | ↳ MNS - Moog's Nether Structures | 3.2.2 |  |
+    | ↳ MSS - Moog's Soaring Structures | 2.3.1 |  |
+    | ↳ MTR - Moog's Temples Reimagined | 2.1.1 |  |
+    | ↳ MMV - Moog's Missing Villages | 2.3.1 |  |
+    | ↳ MMR - Moog's Mineshafts Reimagined | 1.2.1 |  |
+    | ↳ MOS - Moog's Ocean Structures | 1.2.1 |  |
+    | ↳ MP - Moog's Paths | 1.2.1 |  |
     | When Dungeons Arise | 2.1.68 |  |
     | ↳ When Dungeons Arise - Seven Seas | 1.0.4 |  |
     | ChoiceTheorem's Overhauled Village | 3.6.4 |  |
@@ -503,18 +503,18 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
 
     | Name | Version | |
     |---|---|---|
-    | MineColonies | 1.1.1446-1.21.1-snapshot |  |
+    | MineColonies | 1.1.1448 |  |
     | ↳ Structurize | 1.0.840 |  |
     | ↳ BlockUI | 1.0.212 |  |
     | ↳ Domum Ornamentum | 1.0.237-snapshot |  |
     | ↳ Multi-Piston | 1.2.58 |  |
-    | Compatibility Addon for MineColonies | 3.62 |  |
-    | Tweaks Addon for MineColonies | 3.36 |  |
+    | Compatibility Addon for MineColonies | 3.63 |  |
+    | Tweaks Addon for MineColonies | 3.37 |  |
     | Pathfinding Edition for MineColonies | 1.0.6-BETA-1.1 |  |
     | Disable MineColonies Abandoned Structures | 1.0.2 |  |
     | JadeColonies | 1.6.1 |  |
-    | Safepaths (MineColonies) | 2.5.1 |  |
-    | Bits and Bobs for MineColonies | 1.0.6 |  |
+    | Safepaths (MineColonies) | 3.0.0 |  |
+    | Bits and Bobs for MineColonies | 0.1.1 |  |
     | MineColonies Pillager Patrol Fix | 1.0.0 |  |
 
 ## Client only
@@ -529,7 +529,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | ↳ Sodium Extra | 0.9.7 | client only |
     | ↳ Reese's Sodium Options | 2.2.9 | client only |
     | Iris Shaders | 1.8.14-beta.1 | client only |
-    | ↳ Euphoria Patcher | 1.11.7-r5.10.1 | client only |
+    | ↳ Euphoria Patcher | 1.11.8-r5.10.1 | client only |
     | ImmediatelyFast | 1.6.15 | client only |
     | Entity Culling | 1.12.3 | client only |
     | More Culling | 1.0.11 | client only |
@@ -542,18 +542,19 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
 
 ### Animations & Models
 
-??? note "Animations & Models (8)"
+??? note "Animations & Models (9)"
 
     | Name | Version | |
     |---|---|---|
-    | Entity Model Features (EMF) | 3.3.16 | client only |
-    | Entity Texture Features (ETF) | 7.2.10 | client only |
+    | Entity Model Features (EMF) | 3.3.17 | client only |
+    | Entity Texture Features (ETF) | 7.2.11 | client only |
     | Entity Player Compat (EPC) | 2.2.3 | client only |
     | First-person Model | 2.8.0 | client only |
     | Not Enough Animations | 1.12.8 | client only |
     | Eating Animation | 6.0.1 | client only |
     | Shoulder Surfing Reloaded | 5.4.0 | client only |
     | Item Physic Lite | 1.6.13 | client only |
+    | Fancy World Animations | 1.3.18 | client only |
 
 ### EMF Compatibility
 
@@ -576,7 +577,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Name | Version | |
     |---|---|---|
     | Sound Physics Remastered | 1.5.5 | client only |
-    | AmbientSounds 6 | 6.4.0 | client only |
+    | AmbientSounds 6 | 6.4.1 | client only |
     | Sounds | 2.4.22 | client only |
     | ↳ MRU | 1.0.41 | client only |
     | Visuality: Reforged | 3.0.0 | client only |
@@ -597,7 +598,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Icon Leading Tooltip | 1.0.8 | client only |
     | Item Highlighter | 1.1.11 | client only |
     | Enchantment Descriptions | 21.1.11 | client only |
-    | Beautiful Enchanted Books (Mod Edition) | 6.0.0 | client only |
+    | Beautiful Enchanted Books (Mod Edition) | 7.0.0 | client only |
     | Health Bars | 21.1.1 | client only |
     | ↳ HealthBars NameTag Fix | 1.1.0 | **my mod**, client only |
     | Enhanced Boss Bars | 1.1.3 | client only |
@@ -618,7 +619,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Packed Packs | 2.5.0 | client only |
     | Packscope | 0.1.0 | **my mod**, client only |
     | Statscope | 0.1.5 | **my mod**, client only |
-    | Hudscope - Combined RPG HUD | 0.4.1 | **my mod**, client only |
+    | Hudscope - Combined RPG HUD | 0.5.0 | **my mod**, client only |
 
 ### JEI Add-ons
 
@@ -633,7 +634,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Just Enough Effect Descriptions (JEED) | 2.3.6 | client only |
     | JourneyMap Integration (JMI) | 1.9.1 | client only |
     | Create JEI Compat | 1.0.3 | client only |
-    | Silent Gear JEI | 1.2.6 | client only |
+    | Silent Gear JEI | 1.2.7 | client only |
 
 ## Resource packs and shaders
 
@@ -668,7 +669,7 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | ↳ Ashen + Falling Leaves Support | 1.1 |  |
     | Basic Nether Ores 32x | – |  |
     | Better Lanterns | 1.2 |  |
-    | ImmersiveRPG Style | 1.0.0 | **my pack** |
+    | ImmersiveRPG Style | 1.1.0 | **my pack** |
 
     **Interface & Icons**
 
@@ -689,4 +690,4 @@ The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
     | Visual Titles | 1.3 |  |
     | Biome Edition Traveler's Titles | 1.3 |  |
     | More Biome Edition Traveler's Titles | 1.1 | **my pack** |
-    | Traveler's Titles Conflict Fix | – |  |
+    | Traveler's Titles Conflict Fix | – | **my pack** |

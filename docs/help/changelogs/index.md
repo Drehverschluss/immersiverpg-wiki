@@ -10,6 +10,7 @@ Before you update an existing world, read the section **Existing worlds** in the
 
 | Version | Highlights |
 |---|---|
+| [v0.10.1‑Beta](v0-10-1.md) | My new mod Journeyscope shows structures and monster levels on the map, raids are as hard as planned again, fair chances for Uniques in chests, and DarkTimer spares items close to you |
 | [v0.10.0‑Beta](v0-10-0.md) | My mods Hudscope (new HUD), Flaskborne (flasks that refill in battle) and Apothic Accessories Fix. Loot reworked: good gear can drop from anywhere |
 | [v0.9.0‑Beta](v0-9-0.md) | The classes Stormcaller and Blightcaller, Statscope tooltips, Mob Classes, Better Mob Combat and Loot & Explore with the Frozen Depths |
 | [v0.8.0‑Beta1](v0-8-0.md) | Gearscope character screen on E, Renegades, mana instead of runes with RunelessRPG, new rules for death and graves |

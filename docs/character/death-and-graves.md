@@ -61,6 +61,7 @@ Every item in your hotbar, your offhand and your armor slots loses **10 % of its
 
 - **Where is it?** At the place where you died. The chat shows you the coordinates, and your map marks the place as a waypoint.
 - **How do I open it?** Right-click it, or sneak while you stand on it. You get everything back.
+- **Accessories you carried in your inventory:** after you respawn and when you open your grave, the game puts matching ones into free slots on its own.
 - **Is it safe?** Nobody can break it, not even an explosion, and it does not disappear after some time. But it is **open for everyone**. The label says "unlocked".
 - **No grave?** If the 27 slots were empty, there is nothing to bury, and no grave appears.
 - **You die again next to it?** Then your new items go into the same grave.
@@ -254,7 +255,7 @@ Put 4 Grave Dust into the corners, Clay Balls at the top and the bottom, Leather
     | **Frost Resistance** | Snowball | 75 % less damage from frost |
     | **Mercy** | Honeycomb | Shares your good effects with your friends nearby |
 
-    There is one more that you cannot craft: the **Scroll of Projectile Reflection** sends arrows and other projectiles back to the shooter. You can only get it from a **Grave Guardian**, who rarely appears next to a decorative grave, about as often as a soul. The guardian trades random scrolls for a Wither Skeleton Skull or for Ghast Tears, and this one can be among them.
+    There is one more that you cannot craft: the **Scroll of Projectile Reflection** sends arrows and other projectiles back to the shooter. You can only get it from a **Grave Guardian**, who rarely appears next to a decorative grave, about as often as a soul. The guardian trades random scrolls for a Wither Skeleton Skull or for Ghast Tears, and this one can be among them. For 1 Netherite Ingot and 20 gems, you get a random accessory, and it can even be a Unique.
 
 ??? note "All books"
     Hold the book in your offhand and the item in your main hand, then right-click a haunted grave. The book is used up.
@@ -263,7 +264,6 @@ Put 4 Grave Dust into the corners, Clay Balls at the top and the bottom, Leather
     |---|---|
     | **Book of Repairing** | Repairs an item |
     | **Book of Disenchantment** | Takes enchantments off an item and gives them to you as books |
-    | **Book of Magic Impregnation** | Enchants an item or makes its magic stronger |
     | **Book of Recycling** | Turns an item back into its ingredients, its enchantments are lost |
     | **Book of Scribe** | Copies a magic scroll |
     | **Book of Oblivion** | Resets your perks, without an item |

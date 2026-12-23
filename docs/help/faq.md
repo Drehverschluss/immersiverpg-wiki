@@ -104,7 +104,14 @@ These are the questions I get asked most often, sorted by topic. Click a questio
     Graves are open right away, and there is no Grave Key. Death should cost you something, so you have to make your own way back. On the other hand, your friends can get your things for you.
 
 ??? question "My items on the ground are gone"
-    About every 10 minutes, the mod DarkTimer clears all dropped items in the world, so they do not slow down the game. A "dark mage" warns you in the chat 10 minutes, 1 minute and 10 seconds before. Pick up what you need in time, and put it into a chest. Your grave is safe.
+    About every 10 minutes, the mod DarkTimer clears old items, so they do not slow down the game. It only takes items that have been on the ground for at least a minute and have no player within 64 blocks. A "dark mage" warns you in the chat 10 minutes, 1 minute and 10 seconds before.
+
+    Items close to you are safe from it, but they disappear after 5 minutes, as in normal Minecraft. So put what you need into a chest. Your grave is safe.
+
+??? question "How do I see structures and monster levels on my map?"
+    Craft a **Structure Scanner** and a **Danger Scanner**. Hold them in your hands, or wear one of them in the accessory slot **Informational**. Everything you scan stays on your map.
+
+    The map only knows places you have scanned. To add one you visited before, go there again with a Structure Scanner. All tiers and recipes are under [Structures and monster levels](../interface/hud-and-interface.md#structures-and-monster-levels).
 
 ??? question "How do I travel fast?"
     Build **Waystones** and activate the ones you find. Traveling between them costs XP levels: the further, the more, but never more than 27. Going to another dimension always costs 27. With a **Return Scroll** or a **Warp Scroll**, the trip is free.

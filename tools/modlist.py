@@ -69,6 +69,7 @@ def parse(text):
         name = body.removeprefix(CHILD).strip()
         name, note = re.sub(r"\s+\((?:für|braucht|Iris-|Stimmen|Abhängigkeit|Jade-|ohne)[^)]*\)\s*$", "", name), name
         name = re.sub(r"\s*\.{2,}$", "", name)
+        name = re.sub(r"^(\w+)\s+- ", r"\1 - ", name)  # "MNS  - Moog's ..." is one name
         m = ENTRY.match(name)
         if m:
             name, version = m["name"], m["ver"]

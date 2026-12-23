@@ -237,6 +237,9 @@ On Silent Gear items, the same three keys show properties (<kbd>Left Ctrl</kbd>)
     | <kbd>B</kbd> | Boost |
     | <kbd>&#96;</kbd> | Turn mouse steering on or off |
     | <kbd>Left Alt</kbd> (hold) | Look around freely |
+    | <kbd>Ctrl</kbd> + <kbd>1</kbd>, <kbd>2</kbd> … | Change your seat, for example to the ballista of the Warship. You do not drink from your flasks then |
+
+    The ballista and the Heavy Crossbow also take arrows from Silent Gear. They deal the same damage as normal arrows there.
 
 ## Keys that do more than one thing
 

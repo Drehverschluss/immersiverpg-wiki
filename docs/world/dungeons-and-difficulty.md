@@ -97,7 +97,7 @@ A monster of level 1 has its normal values. At level 20, it has four times its b
 
 ### Level up a creature
 
-About 1 in 19 monsters from level 2 on drops a special item when you defeat it. Right-click a creature with it, and it goes up by one level. You can use it on a tamed wolf or an Iron Golem, for example.
+About 1 in 19 monsters from level 2 on drops a special item when you defeat it, and more of them do if you have the attribute **Luck**. Right-click a creature with it, and it goes up by one level. You can use it on a tamed wolf or an Iron Golem, for example.
 
 | Item | Works up to level | Drops from monsters of level |
 |---|---:|---|
@@ -346,6 +346,8 @@ The two displays under your minimap come from my mod **Perilscope**:
 
 - **Area Level** is the level of the monsters that spawn where you stand. It is always there, and its color goes from green to red.
 - **The zone** only appears while you are inside one. Villages and ruins are green, everything else goes from yellow to red.
+
+With scanners, you also get the structures and monster levels around you onto your map, see [Structures and monster levels](../interface/hud-and-interface.md#structures-and-monster-levels).
 
 Press <kbd>Numpad /</kbd> to move them. Drag a display to another place, change its size with the mouse wheel, or hide it with a right-click. More about it is on the [GitHub page of Perilscope](https://github.com/Drehverschluss/perilscope).
 

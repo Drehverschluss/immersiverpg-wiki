@@ -94,9 +94,11 @@ Press <kbd>Esc</kbd> and open **Options**. The small button to the left of the *
 |---|---|---|
 | **Enable Rendering** | True | **False** turns the far view off completely |
 | **LOD Chunk Render Distance Radius** | 256 chunks, that is about 4,000 blocks | Try 128 or 64 |
-| **Quality Preset** | 3. Medium | **2. Low** or **1. Minimum** |
+| **Quality Preset** | 2. Low | **1. Minimum** |
 | **Show Generation Progress** | Overlay | Does not change the FPS |
 | **Enable Cloud Rendering** | True | **False** saves a little |
+
+I keep the quality of the far view low, so the game runs faster. If your PC has power to spare, choose **3. Medium** or higher as the **Quality Preset**.
 
 Distant Horizons draws its own clouds, but only in the Overworld. That is why the normal clouds of Minecraft are off.
 
@@ -197,7 +199,7 @@ These two are in the list on the left. Click the arrow on the picture of a pack 
 
 | Pack | What it does |
 |---|---|
-| **ImmersiveRPG Style** | My own pack for this modpack. Chests, Shulker Boxes, Iron Chests, backpacks, the terminals of Tom's Simple Storage and the trash slot get the dark stone look of the HUD. It has to be above Ashen 16x, so leave it at the top. |
+| **ImmersiveRPG Style** | My own pack for this modpack. Chests, Shulker Boxes, Iron Chests, backpacks, Pocket Storage, the terminals of Tom's Simple Storage and the trash slot get the dark stone look of the HUD. It has to be above Ashen 16x, so leave it at the top. |
 | **Hudscope Pixel Themes** | All looks of the HUD as classic pixel art |
 
 ![A chest with the pack ImmersiveRPG Style](../assets/images/interface/style-chest.png){ width="358" height="381" loading=lazy }
@@ -223,6 +225,7 @@ Many small mods make the world feel alive. If one of them bothers you, you find 
     | **Eating Animation** | Food gets smaller while you eat it |
     | **First-person Model** | Your own body in first person |
     | **Item Physic Lite** | Dropped items lie flat on the ground instead of floating |
+    | **Fancy World Animations** | Doors, trapdoors, levers and many other blocks move smoothly. To change it, open **Mods → Fancy World Animations → Config** |
     | **Shoulder Surfing Reloaded** | The [shoulder camera](hud-and-interface.md#camera) |
 
 ??? note "Light, weather and particles"
@@ -287,11 +290,11 @@ These mods work in the background. You do not have to set up anything.
     | **Clumps** | Joins XP orbs into one |
     | **Fast Leaf Decay** | Leaves disappear quickly after you cut down a tree |
     | **Get it Together, Drops** | Joins the same items on the ground into one stack |
-    | **DarkTimer** | Clears dropped items every 10 minutes, see below |
+    | **DarkTimer** | Clears old items on the ground every 10 minutes, see below |
     | **AI Improvements** | Faster thinking for creatures |
     | **Log Begone** | Keeps the log file short |
     | **Distant Horizons** | The [far view](#the-far-view) |
     | **Chunky** | Generates land in advance |
 
 !!! warning "Items on the ground disappear"
-    About every 10 minutes, **DarkTimer** clears **all** dropped items in the world. A "dark mage" warns you in the chat 10 minutes, 1 minute and 10 seconds before. So pick up what you need and put it into a chest. Your [grave](../character/death-and-graves.md) is safe, because it is a block and not a dropped item.
+    About every 10 minutes, **DarkTimer** clears items that have been on the ground for at least a minute and have no player within **64 blocks**. A "dark mage" warns you in the chat 10 minutes, 1 minute and 10 seconds before. Items close to you disappear after 5 minutes, as in normal Minecraft. So pick up what you need and put it into a chest. Your [grave](../character/death-and-graves.md) is safe, because it is a block and not a dropped item.

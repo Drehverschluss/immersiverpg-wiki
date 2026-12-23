@@ -4,18 +4,7 @@ description: "Problems I already know about in the current version of the pack, 
 
 # Known Issues
 
-These are the problems I know about in **v0.10.0-Beta**, and what you can do until they are fixed. Yours is not here? Please tell me in the bug reports forum on [Discord](https://discord.gg/Gv7RK8czWy).
-
-## Raids are harder than planned
-
-**What happens:** MineColonies raids run with the raid difficulty 5, and raiders dig through blocks to get into your colony. Both are the defaults of MineColonies. I had planned a difficulty of 3 and raiders that only break doors, but an update of MineColonies renamed the settings.
-
-**What you can do:** set these two values in `config/minecolonies-server.toml` and restart the game or the server. The next version of the pack has them again.
-
-```
-raidDifficulty = 3
-raidersbreakblocks = false
-```
+These are the problems I know about in **v0.10.1-Beta**, and what you can do until they are fixed. Yours is not here? Please tell me in the bug reports forum on [Discord](https://discord.gg/Gv7RK8czWy).
 
 ## Health bar of the creature you look at
 

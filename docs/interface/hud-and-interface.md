@@ -153,6 +153,8 @@ With `/hudscope layout` you open the layout editor. Every part gets a frame with
 - **Drag** a part with the left mouse button. It snaps to edges, to the middle and to its old place.
 - **Right-click** a part to detach it from the belt, to reset it or to hide it. The belt, the orbs and the cast bar cannot be hidden.
 - **Arrow keys** move the selected part pixel by pixel.
+- **Bring forward** and **Send backward** in the right-click menu decide which part lies in front. <kbd>Page Up</kbd> and <kbd>Page Down</kbd> do the same.
+- Your dodge rolls are a part of their own, called **Roll Charges**. You can move, detach or hide them too.
 - **Undo** takes back your last step, and **Reset All** brings back the layout of the pack.
 
 The editor shows example data, so you can also place parts that are empty right now. Every detail is in the [wiki of Hudscope](https://github.com/Drehverschluss/Hudscope/wiki/Layout).
@@ -192,9 +194,47 @@ In the shoulder camera, the panel shows the creature your character faces, and t
 - Above the minimap you see the time of day, below it your position and the biome.
 - Monsters, animals, villagers, pets and other players show up as icons.
 - When you die, the map marks the place with a red cross.
-- My mod **JourneyMap Extra InfoSlots** adds two more values you can show around the minimap: your level and the monster level. They are off, because Area Level already shows you the danger. If you want them, choose them in the minimap options of JourneyMap.
+- With scanners, you also see [structures and monster levels](#structures-and-monster-levels) on both maps.
 
 The chunks you claim have their own map on <kbd>M</kbd>. FTB Chunks also has a minimap, but I turned it off, because one is enough.
+
+#### Structures and monster levels
+
+![The map with colored markers for structures, the legend and the monster levels](../assets/images/interface/journeyscope-map.webp){ width="1280" height="720" loading=lazy }
+
+My mod **[Journeyscope](https://www.curseforge.com/minecraft/mc-mods/journeyscope)** marks the structures you discover on your map and colors the land by the level of its monsters. Light is low, dark red is high. In this pack, you need two scanners for it:
+
+- The **Structure Scanner** finds structures around you.
+- The **Danger Scanner** measures the monster levels around you.
+
+| Tier | Structure Scanner | Danger Scanner |
+|---|---|---|
+| **1 Copper** | 24 blocks: kind, name and height | 2 chunks, only on the surface |
+| **2 Brass** | 48 blocks, also the zone and the dungeon tier | 4 chunks, only on the surface |
+| **3 Amethyst** | 80 blocks, also the monster level and the depth | 8 chunks, in caves and in the Nether 4 |
+| **4 Grand Scanner**, both in one | 128 blocks, shows everything | 12 chunks, in caves and in the Nether 6, plus the layer above and below you |
+
+- **Where it works:** in your main hand, in your offhand or in the accessory slot **Informational**, in the second tab of the small box on your [character screen](#the-character-screen). There is only one of these slots, and the Fish Finder uses it too. So wear one scanner and hold the other one. In your inventory, a scanner does nothing.
+- **Only scanned places show up.** Once they are on the map, they stay there, even without a scanner. A "?" means that your scanner cannot recognize this yet, so come back with a better one.
+- **Right-click a marker** to choose **Mark as Done** or **Create Waypoint**.
+- **Buttons and legend:** the buttons on the right side of the big map show or hide structures, done structures and monster levels, and a click on a line in the legend hides that kind of structure.
+
+![A scanner in the slot Informational, in the second tab of the small box on the character screen](../assets/images/interface/scanner-slot.png){ width="612" height="294" loading=lazy }
+
+??? note "Recipes of the scanners"
+    You can only craft scanners, there are none in chests.
+
+    | Scanner | Ingredients |
+    |---|---|
+    | **Copper Structure Scanner** | 6 Copper Ingots, Glass, Redstone Dust, Compass |
+    | **Copper Danger Scanner** | 6 Copper Ingots, Glass, Redstone Dust, Spider Eye |
+    | **Brass Structure Scanner** | Copper Structure Scanner, 6 Gold Ingots, Diamond, Amethyst Shard |
+    | **Brass Danger Scanner** | Copper Danger Scanner, 6 Gold Ingots, Diamond, Blaze Rod |
+    | **Amethyst Structure Scanner** | Brass Structure Scanner, 4 Iron Ingots, 3 Amethyst Shards, Echo Shard |
+    | **Amethyst Danger Scanner** | Brass Danger Scanner, 4 Iron Ingots, 3 Amethyst Shards, Echo Shard |
+    | **Grand Scanner** | Both Amethyst Scanners, Nether Star and Ender Dragon Scales, which the [Ender Dragon](../world/bosses.md) drops |
+
+Everything else about the map is in the [wiki of Journeyscope](https://github.com/Drehverschluss/Journeyscope/wiki).
 
 ### All displays
 

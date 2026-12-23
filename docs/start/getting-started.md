@@ -101,6 +101,8 @@ Both change their color from green to red. **Green is harmless, red is dangerous
 
 You can move, resize and restyle the displays with <kbd>Numpad /</kbd>. They come from my mod [Perilscope](https://github.com/Drehverschluss/perilscope).
 
+With scanners, you can also put structures and monster levels [on your map](../interface/hud-and-interface.md#structures-and-monster-levels).
+
 ## World Tier
 
 Your **World Tier** is something else. The Area Level belongs to the place, the World Tier belongs to you. There are five of them, you start on **Haven**, and each one makes the world around you harder and your rewards better.
