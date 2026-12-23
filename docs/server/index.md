@@ -139,7 +139,7 @@ You can change how fast the server sends it. Open `config/DistantHorizons.toml` 
 
 I chose these values so that a connection at home survives when several players join at once. 5,000 KB per second are about 40 Mbit/s of upload. If your connection is slower, lower both values. If your server has a fast one, raise them, and new players see the far view sooner.
 
-!!! info "Is your server older than v0.10.1?"
+!!! info "Is your server older than v0.11.0?"
     The server files of v0.9.0 and v0.10.0 had other values here by mistake, and the server generated the far view on its own. Replace `config/DistantHorizons.toml` with the file from the new server files.
 
 ### Generate the world in advance

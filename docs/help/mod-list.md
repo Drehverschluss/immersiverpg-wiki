@@ -4,7 +4,7 @@ description: "All mods, resource packs and shaders of the pack with their versio
 
 # Mod List
 
-All mods of the pack in version **v0.10.1-Beta**, sorted by topic. These are 350 mods for client and server, 75 mods that only the client needs, and 27 resource packs and shaders.
+All mods of the pack in version **v0.11.0-Beta**, sorted by topic. These are 350 mods for client and server, 75 mods that only the client needs, and 27 resource packs and shaders.
 
 The pack runs on Minecraft 1.21.1 with NeoForge 21.1.268.
 

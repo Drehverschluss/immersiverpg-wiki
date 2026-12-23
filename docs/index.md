@@ -14,7 +14,7 @@ hide:
 [:fontawesome-brands-discord: Join the Discord](https://discord.gg/Gv7RK8czWy){ .md-button }
 
 <!-- pack version: the only place for it on this page, change it with every release -->
-This wiki describes version **v0.10.1-Beta**.
+This wiki describes version **v0.11.0-Beta**.
 { .wiki-version }
 
 ## New here?
